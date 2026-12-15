@@ -1,0 +1,233 @@
+<div align="center">
+
+<img src="build/icon.png" width="132" alt="DMG Store logo: a shop awning over app icons, standing on a Mac disk">
+
+# DMG Store
+
+**Nearly 3,500 free apps for your Mac, in one place.**<br>
+Find an app, press Get, and it is in your Applications folder.
+
+[![Latest release](https://img.shields.io/github/v/release/azizsimx/dmg-store?label=release&color=0a6a85)](https://github.com/azizsimx/dmg-store/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/azizsimx/dmg-store/total?color=0a6a85)](https://github.com/azizsimx/dmg-store/releases)
+[![macOS 13 or newer, Apple silicon](https://img.shields.io/badge/macOS_13+-Apple_silicon-0a6a85?logo=apple)](#which-macs-it-works-on)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-0a6a85)](LICENSE)
+
+### [Download for Mac](https://github.com/azizsimx/dmg-store/releases/latest)
+
+[Install guide](docs/INSTALL.md) &nbsp;|&nbsp; [Browse the apps online](https://azizsimx.github.io/dmg-store/) &nbsp;|&nbsp; [Suggest an app](https://github.com/azizsimx/dmg-store/issues/new?template=suggest-an-app.yml) &nbsp;|&nbsp; [Report a problem](https://github.com/azizsimx/dmg-store/issues/new/choose)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/discover-dark.png">
+  <img src="docs/discover.png" alt="The Discover page, with popular apps and a sidebar of categories">
+</picture>
+
+</div>
+
+## Why DMG Store
+
+Good free Mac apps are scattered over thousands of GitHub pages. You have to find the right file, check that it suits your Mac, drag it to Applications, and come back for every update. DMG Store does that for you:
+
+- **One button.** Press **Get**. The app comes straight from its developer, is checked, and lands in Applications. Nearly all Mac apps need no setup and no Terminal.
+- **Easy to find.** 16 categories with shelves such as "Edit video" or "Passwords and two-factor codes", and a search that understands what an app is for.
+- **Always current.** See every update on one page and install them all with one click. The list itself refreshes every day.
+- **Add anything from GitHub.** Paste a project's link. DMG Store finds the newest version for your Mac, installs it and tells you about updates.
+- **Honest labels.** An app that isn't fully open source, is no longer developed or hasn't been checked by Apple says so on its page.
+- **Private.** No account, no ads, no tracking.
+
+| Popular apps for daily life | Free instead of paid |
+| :---: | :---: |
+| ![Popular apps, grouped by need](docs/popular.png) | ![Free choices in place of Photoshop, Lightroom and others](docs/paid.png) |
+| **Shelves by type** | **Add any project from GitHub** |
+| ![Trajectory analysis tools on their shelves](docs/category.png) | ![Adding a project by pasting its link](docs/github.png) |
+
+## Install
+
+1. **Download** the `.dmg` from the [latest release](https://github.com/azizsimx/dmg-store/releases/latest), open it, and drag DMG Store onto Applications.
+2. **Open it.** If macOS says **"DMG Store" Not Opened**, Apple hasn't checked that version. You only need to do this once:
+
+   ![Press Done, then Open Anyway in Privacy & Security, then confirm](docs/first-open.png)
+
+3. **Press Get** next to any app.
+
+Command-line and science tools, such as FFmpeg and GROMACS, come through [Homebrew](https://brew.sh). The first time you get one, DMG Store walks you through setting it up.
+
+The [install guide](docs/INSTALL.md) covers every step and what to do if something goes wrong.
+
+### Which Macs it works on
+
+| Your Mac | Works? |
+| --- | --- |
+| Apple silicon: M1, M2, M3, M4 and later, including Pro, Max and Ultra | Yes, with macOS 13 or newer |
+| Intel | No |
+
+To check yours, open the Apple menu and choose **About This Mac**.
+
+## What you will find
+
+| For | For example |
+| --- | --- |
+| Writing and notes | LibreOffice, Joplin, TeXstudio, Stirling PDF |
+| Mac utilities | Stats, MonitorControl, Hidden Bar, Pearcleaner, Boring Notch |
+| Productivity | Rectangle, Maccy, AltTab, Espanso |
+| Audio and video | VLC, IINA, OBS, HandBrake, Kdenlive, Audacity |
+| Design and 3D | GIMP, Krita, Inkscape, Blender, darktable |
+| Internet and chat | Firefox, Thunderbird, Signal, LocalSend, qBittorrent |
+| Privacy and security | KeePassXC, Bitwarden, LuLu, Mullvad VPN |
+| AI | Ollama, Jan, Cherry Studio, and dictation, usage meters and coding agents |
+| Developer tools | Ghostty, Zed, VSCodium, UTM, Podman Desktop, DBeaver |
+| Games | Luanti, SuperTuxKart, OpenEmu, RetroArch |
+
+### Free instead of paid
+
+| Instead of | Try |
+| --- | --- |
+| Adobe Photoshop | GIMP, Krita, Pinta |
+| Adobe Lightroom | darktable, RawTherapee |
+| Adobe Premiere Pro | Kdenlive, Shotcut |
+| Adobe Acrobat | Stirling PDF, PDFsam Basic, Skim |
+| Microsoft Office | LibreOffice, ONLYOFFICE |
+| Notion | AppFlowy, AFFiNE |
+| 1Password | KeePassXC, Bitwarden |
+| CleanMyMac | PureMac |
+| SPSS | jamovi, JASP |
+| GraphPad Prism | LabPlot, jamovi, Veusz |
+
+The app has about forty of these, each with a description and a Get button.
+
+## For molecular simulation
+
+DMG Store is made by a computational chemist, so it also carries what you need to run, analyze and draw simulations on a Mac.
+
+| For | Tools |
+| --- | --- |
+| Molecular dynamics | GROMACS, OpenMM, LAMMPS, PLUMED, AmberTools, ACPYPE, Packmol, Martinize2 |
+| Trajectory analysis | MDAnalysis, MDTraj, gmx_MMPBSA, ProLIF, deeptime, alchemlyb |
+| Molecular visualization | PyMOL, Avogadro, OVITO, NGLView, ParaView, Molecular Nodes |
+| Chemistry and docking | RDKit, Open Babel, AutoDock Vina, PoseBusters, PLIP, xTB, Psi4, CP2K |
+| Machine learning | PyTorch, PyTorch Geometric, Chemprop, TorchANI, NequIP |
+| Research and data | JupyterLab, pandas, Matplotlib, Veusz, Zotero, Fiji, RStudio |
+
+- Python tools share one environment in `~/.dmgstore`, apart from any other Python on your Mac. A tool that clashes with the others gets an environment of its own.
+- The GROMACS build runs on the CPU. That suits system setup, short tests and analysis.
+- VMD and UCSF ChimeraX link to their own download pages. They are free for non-commercial use but **not** open source.
+
+## Is it safe?
+
+- **Checked downloads.** A file must match the checksum that Homebrew or GitHub publishes for it, and the app's signature must be intact. Otherwise nothing is installed. When GitHub has no checksum for an older file, DMG Store says so and compares the size.
+- **macOS still has its say.** Apps stay marked as downloaded, so macOS runs its own check when you first open them.
+- **No passwords.** DMG Store never asks for yours. If an installer needs it, the command opens in Terminal, where you can read it first.
+- **No surprises.** The app can't use your camera, microphone or Bluetooth, and it updates itself only with files signed by this project's own key.
+- **Open from end to end.** Every release comes with checksums and proof that GitHub built it from this code. [How to check](docs/INSTALL.md#check-your-download).
+
+It connects only to GitHub (the list, logos and new versions), to Homebrew and conda-forge (command-line and science tools), and to an app's developer when you press Get. Homebrew's usage statistics are switched off.
+
+Being on the list is not a security review. DMG Store installs what each project publishes, so choose apps you trust.
+
+## Questions
+
+<details>
+<summary><b>Why does macOS say "Not Opened"?</b></summary>
+<br>
+
+Apple checks an app only when its developer pays for the Apple Developer Program. Many free apps skip that, and so may the copy of DMG Store you downloaded. Follow the picture under [Install](#install) once, and from then on the app opens normally. Do it only with a copy from [this project's Releases page](https://github.com/azizsimx/dmg-store/releases/latest).
+
+</details>
+
+<details>
+<summary><b>Is everything here open source?</b></summary>
+<br>
+
+About 95 of every 100 apps are. The others publish their code under a licence that sets limits, name no licence at all, or, like VMD, are free only for some uses. They carry the label **Not open source**, and Settings can hide them all.
+
+</details>
+
+<details>
+<summary><b>An app is missing. How do I add it?</b></summary>
+<br>
+
+For yourself: open **Add from GitHub**, paste the link and press **Look up**. For everybody: [suggest it](https://github.com/azizsimx/dmg-store/issues/new?template=suggest-an-app.yml), or add its link to [`catalog/github.txt`](catalog/github.txt).
+
+</details>
+
+<details>
+<summary><b>Why does it say that GitHub's lookups are used up?</b></summary>
+<br>
+
+GitHub answers sixty questions an hour from one internet connection. DMG Store asks it when the list doesn't know an app's newest file yet. The message says when you can go on.
+
+</details>
+
+<details>
+<summary><b>Where do the apps come from?</b></summary>
+<br>
+
+A job on GitHub rebuilds the list every day from three sources:
+
+1. **[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years.
+2. **[OpenMacApps](https://openmacapps.com).** Its editors read the licence of every app. New ones arrive here with the daily job.
+3. **[`catalog/github.txt`](catalog/github.txt).** One link per line, chosen by hand. It includes the apps that only [opendmg.app](https://opendmg.app) had.
+
+Science and command-line tools are picked by hand and come from Homebrew and conda-forge.
+
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+<br>
+
+Drag DMG Store from Applications to the Trash. Apps you installed with it stay. Science tools live in the hidden folder `.dmgstore` in your home folder; delete that too if you no longer need them.
+
+</details>
+
+## Contribute
+
+You can help without writing code: [suggest an app](https://github.com/azizsimx/dmg-store/issues/new?template=suggest-an-app.yml), or [report one](https://github.com/azizsimx/dmg-store/issues/new/choose) that has the wrong logo, description or shelf. [CONTRIBUTING.md](CONTRIBUTING.md) shows which file to edit for what.
+
+To work on the app itself, you need Node.js 22 or newer:
+
+```sh
+git clone https://github.com/azizsimx/dmg-store.git
+cd dmg-store
+npm install
+npx install-electron      # downloads the Electron runtime
+npm start
+```
+
+| Command | What it does |
+| --- | --- |
+| `npm test` | Runs the unit tests |
+| `npm run test:ui` | Drives the real app against a pretend Homebrew |
+| `npm run add -- LINK` | Adds a GitHub project to the list for everybody |
+| `npm run catalog` | Rebuilds the app list from live sources |
+| `npm run build:mac` | Makes the `.dmg` and `.zip`, on a Mac |
+
+There are no runtime dependencies and no build step: what you read in `src` is what runs.
+
+<details>
+<summary><b>What is in which folder</b></summary>
+<br>
+
+| Folder | What is in it |
+| --- | --- |
+| `src/main` | Everything that touches the Mac: downloads, commands, queue, detection |
+| `src/renderer` | The interface, also used as the website |
+| `src/shared` | Checks that every downloaded app list must pass, and the reader for GitHub projects |
+| `catalog/github.txt` | One link per line: projects taken straight from GitHub |
+| `catalog/curation` | The hand-edited part of the list: types, descriptions, popular apps, alternatives |
+| `catalog/icons` | One logo per app, made by `npm run catalog` |
+| `scripts` | Builds the list, the logos, the website and the pictures |
+| `electron-builder.js` | How the Mac app is packaged, signed and notarized |
+
+To publish a release of your own, see [docs/PUBLISHING.md](docs/PUBLISHING.md).
+
+</details>
+
+If DMG Store saved you some time, a star helps others find it.
+
+## Thanks
+
+To everyone who writes the apps listed here. To [OpenMacApps](https://openmacapps.com), whose directory gave this list most of its apps. And to [Homebrew](https://brew.sh), [conda-forge](https://conda-forge.org), [Electron](https://www.electronjs.org), [Simple Icons](https://simpleicons.org) and [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons). [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) says where descriptions and logos come from, and under which licence.
+
+App names and logos belong to their owners and are shown only to identify each app. DMG Store is not affiliated with them or with Apple. Mac and App Store are trademarks of Apple Inc.
+
+Made by [Abdul Aziz Mandal](https://azizsimx.github.io). Free software under the [MIT licence](LICENSE).
