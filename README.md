@@ -4,7 +4,7 @@
 
 # DMG Store
 
-**Nearly 3,500 free apps for your Mac, in one place.**<br>
+**About 3,900 free apps for your Mac, in one place.**<br>
 Find an app, press Get, and it is in your Applications folder.
 
 [![Latest release](https://img.shields.io/github/v/release/azizsimx/dmg-store?label=release&color=0a6a85)](https://github.com/azizsimx/dmg-store/releases/latest)
@@ -31,15 +31,16 @@ Good free Mac apps are scattered over thousands of GitHub pages. You have to fin
 - **Easy to find.** 16 categories with shelves such as "Edit video" or "Passwords and two-factor codes", and a search that understands what an app is for.
 - **Clear app pages.** See what an app does, its licence, where it comes from and what is checked. Many pages have screenshots too.
 - **Always current.** See every update on one page and install them all with one click. The list itself refreshes every day.
-- **Add anything from GitHub.** Paste a project's link. DMG Store finds the newest version for your Mac, installs it and tells you about updates.
+- **Add anything from GitHub.** Paste a project's link. DMG Store finds the newest version for your Mac, gives the app its own logo, puts it in the section that fits its description, and tells you about updates.
+- **Every app on one page.** **All apps** shows how many there are, of which kind, and which ones are new.
 - **Honest labels.** An app that isn't fully open source, is no longer developed or hasn't been checked by Apple says so on its page.
 - **Private.** No account, no ads, no tracking.
 
 | Every app in its own colours | Popular apps for daily life |
 | :---: | :---: |
 | ![The page of MonitorControl, with screenshots, facts and a Get button](docs/app.png) | ![Popular apps, grouped by need](docs/popular.png) |
-| **Free instead of paid** | **Ready-made sets** |
-| ![Free choices in place of Photoshop, Lightroom and others](docs/paid.png) | ![Sets such as a new Mac or a simulation workstation, and things you may want to do](docs/sets.png) |
+| **Free instead of paid** | **All apps, counted and sorted** |
+| ![Free choices in place of Photoshop, Lightroom and others](docs/paid.png) | ![All apps on one page, with how many there are of each kind](docs/all.png) |
 | **Shelves by type** | **Add any project from GitHub** |
 | ![Trajectory analysis tools on their shelves](docs/category.png) | ![Adding a project by pasting its link](docs/github.png) |
 
@@ -140,7 +141,7 @@ Apple checks an app only when its developer pays for the Apple Developer Program
 <summary><b>Is everything here open source?</b></summary>
 <br>
 
-About 95 of every 100 apps are. The others publish their code under a licence that sets limits, name no licence at all, or, like VMD, are free only for some uses. They carry the label **Not open source**, and Settings can hide them all.
+About 92 of every 100 apps are. The others publish their code under a licence that sets limits, name no licence at all, keep their code to themselves, or, like VMD, are free only for some uses. They carry the label **Not open source**, and Settings can hide them all.
 
 </details>
 
@@ -164,9 +165,12 @@ GitHub answers sixty questions an hour from one internet connection. DMG Store a
 <summary><b>Where do the apps come from?</b></summary>
 <br>
 
-A job on GitHub rebuilds the list every day from three sources:
+A job on GitHub rebuilds the list every day:
 
-**[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years.
+- **[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years.
+- **Open directories of Mac apps**, and **[`catalog/github.txt`](catalog/github.txt)**, a list with one link per line.
+
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) names every source and its licence.
 
 Science and command-line tools are picked by hand and come from Homebrew and conda-forge.
 
