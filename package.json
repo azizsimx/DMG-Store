@@ -1,0 +1,43 @@
+{
+  "name": "dmg-store",
+  "productName": "DMG Store",
+  "version": "2.1.0",
+  "description": "A free app store for Mac: nearly 3,500 free apps, sorted by what you want to do.",
+  "license": "MIT",
+  "author": "Abdul Aziz Mandal (https://azizsimx.github.io)",
+  "homepage": "https://github.com/azizsimx/dmg-store",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azizsimx/dmg-store.git"
+  },
+  "private": true,
+  "type": "module",
+  "main": "src/main/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "electron .",
+    "web": "node scripts/build-web.mjs && npx --yes serve dist-web",
+    "test": "node --test \"test/unit/*.test.js\"",
+    "test:ui": "node --test --test-concurrency=1 \"test/ui/*.test.js\"",
+    "test:mac": "node --test \"test/mac/*.test.js\"",
+    "add": "node scripts/add-app.mjs",
+    "catalog": "node scripts/refresh-catalog.mjs",
+    "catalog:tones": "node scripts/tones.mjs",
+    "catalog:check": "node scripts/check-catalog.mjs",
+    "release:key": "node scripts/make-update-key.mjs",
+    "build:icon": "node scripts/build-icon.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "build:mac": "electron-builder --mac --arm64 --publish never",
+    "build:pictures": "node scripts/build-pictures.mjs"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "playwright": "^1.66.0",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0",
+    "yaml": "^2.9.1"
+  }
+}
