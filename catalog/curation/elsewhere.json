@@ -1,0 +1,46 @@
+{
+  "inkscape": {
+    "source": "https://gitlab.com/inkscape/inkscape",
+    "license": "GPL-3.0"
+  },
+  "thunderbird": {
+    "source": "https://hg.mozilla.org/comm-central",
+    "license": "MPL-2.0"
+  },
+  "ovito": {
+    "source": "https://gitlab.com/stuko/ovito",
+    "license": "GPL-3.0"
+  },
+  "skim": {
+    "source": "https://sourceforge.net/projects/skim-app/",
+    "license": "BSD-3-Clause"
+  },
+  "bibdesk": {
+    "source": "https://sourceforge.net/projects/bibdesk/",
+    "license": "BSD-3-Clause"
+  },
+  "librewolf": {
+    "source": "https://codeberg.org/librewolf",
+    "license": "MPL-2.0"
+  },
+  "tor-browser": {
+    "source": "https://gitlab.torproject.org/tpo/applications/tor-browser",
+    "license": "MPL-2.0"
+  },
+  "mkvtoolnix-app": {
+    "source": "https://codeberg.org/mbunkus/mkvtoolnix",
+    "license": "GPL-2.0"
+  },
+  "jalview": {
+    "source": "https://source.jalview.org/",
+    "license": "GPL-3.0"
+  },
+  "basictex": {
+    "source": "https://www.tug.org/texlive/svn/",
+    "license": "LPPL-1.3c"
+  },
+  "mactex-no-gui": {
+    "source": "https://www.tug.org/texlive/svn/",
+    "license": "LPPL-1.3c"
+  }
+}

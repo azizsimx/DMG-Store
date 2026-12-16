@@ -1,0 +1,708 @@
+{
+  "simulation": [
+    {
+      "id": "engines",
+      "name": "Simulation engines",
+      "apps": "gromacs lammps openmm hoomd"
+    },
+    {
+      "id": "setup",
+      "name": "Build and prepare systems",
+      "apps": "packmol ambertools acpype pdbfixer parmed propka pdb2pqr mbuild foyer moltemplate openff-toolkit openmmforcefields openmm-setup openff-interchange openmmdl pdb-tools"
+    },
+    {
+      "id": "sampling",
+      "name": "Enhanced sampling",
+      "apps": "plumed openmm-plumed openmmtools openpathsampling westpa"
+    },
+    {
+      "id": "coarse-grained",
+      "name": "Coarse-grained models",
+      "apps": "vermouth votca"
+    },
+    {
+      "id": "ml-potentials",
+      "name": "Machine-learned force fields",
+      "apps": "openmm-torch openmm-ml deepmd-kit torchmd-net espaloma torchani nequip"
+    }
+  ],
+  "trajectory": [
+    {
+      "id": "read",
+      "name": "Read and analyze trajectories",
+      "apps": "mdanalysis mdtraj gromacswrapper panedr freud prody signac tidynamics"
+    },
+    {
+      "id": "contacts",
+      "name": "Contacts and surfaces",
+      "apps": "prolif mdciao freesasa dssp mdahole2 waterdynamics"
+    },
+    {
+      "id": "free-energy",
+      "name": "Free energies",
+      "apps": "gmx_mmpbsa alchemlyb pymbar openfe"
+    },
+    {
+      "id": "state-models",
+      "name": "States and slow motions",
+      "apps": "deeptime mlcolvar"
+    },
+    {
+      "id": "membranes",
+      "name": "Membranes",
+      "apps": "lipyphilic membrane-curvature"
+    }
+  ],
+  "molviz": [
+    {
+      "id": "viewers",
+      "name": "Structure viewers",
+      "apps": "pymol chimerax vmd molstar jmol"
+    },
+    {
+      "id": "editors",
+      "name": "Molecule editors",
+      "apps": "avogadro wxmacmolplt"
+    },
+    {
+      "id": "notebooks",
+      "name": "Viewers for notebooks",
+      "apps": "nglview py3dmol molviewspec"
+    },
+    {
+      "id": "render",
+      "name": "Render and visualize data",
+      "apps": "povray ovito paraview molecularnodes apbs pyvista"
+    }
+  ],
+  "chemistry": [
+    {
+      "id": "docking",
+      "name": "Docking and binding sites",
+      "apps": "vina smina meeko plip fpocket spyrmsd posebusters"
+    },
+    {
+      "id": "cheminformatics",
+      "name": "Work with compounds",
+      "apps": "rdkit open-babel datamol chemprop deepchem gemmi spglib mordredcommunity molfeat selfies chembl_webresource_client pubchempy"
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum chemistry",
+      "apps": "xtb crest psi4 pyscf cp2k nwchem qe mopac gpaw ase cclib dftd4 geometric phonopy pymatgen"
+    }
+  ],
+  "research": [
+    {
+      "id": "notebooks",
+      "name": "Notebooks and coding for science",
+      "apps": "jupyterlab jupyterlab-app nteract livebook wljs-notebook spyder pyzo rstudio r-app julia-app miniforge racket"
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "apps": "jasp jamovi geoda psychopy octave pandas lmfit statsmodels uncertainties networkx"
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine learning",
+      "apps": "pytorch pytorch_geometric scikit-learn umap-learn hdbscan xgboost shap optuna orange netron lightgbm lightning transformers tensorboard mlflow"
+    },
+    {
+      "id": "plotting",
+      "name": "Plots and data tables",
+      "apps": "gnuplot grace seaborn labplot tad tavotto hdfview graphviz duckdb open-data-editor gephi matplotlib plotly streamlit"
+    },
+    {
+      "id": "references",
+      "name": "References and papers",
+      "apps": "zotero jabref bibdesk tropy"
+    },
+    {
+      "id": "biology",
+      "name": "Biology and sequences",
+      "apps": "biopython biotite hmmer mafft jbrowse igv-desktop jalview treeviewer beast2 localcolabfold snakemake nextflow open-science"
+    },
+    {
+      "id": "imaging",
+      "name": "Imaging and 3D data",
+      "apps": "fiji napari itk-snap cloudcompare vapor-app praat"
+    },
+    {
+      "id": "space-maps",
+      "name": "Maps and space",
+      "apps": "qgis gplates josm geolibre rustgis stellarium celestia kstars satdump"
+    },
+    {
+      "id": "models",
+      "name": "Simulators and calculators",
+      "apps": "netlogo gama-platform openrocket flow5 mujoco digital minizincide speedcrunch sage boinc xquartz"
+    }
+  ],
+  "writing": [
+    {
+      "id": "office",
+      "name": "Office documents",
+      "apps": "libreoffice onlyoffice wordcraft genoffice",
+      "match": "office|word processor"
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "apps": "joplin logseq logseq-og affine appflowy tolaria simplenote tagspaces pile",
+      "match": "\\bnotes?\\b|note-taking|knowledge|outliner|kanban"
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown and text editors",
+      "apps": "coteditor subethaedit zettlr textus writer clearance",
+      "match": "markdown|text editor|plain[- ]text"
+    },
+    {
+      "id": "latex",
+      "name": "LaTeX and papers",
+      "apps": "texshop texmacs basictex mactex-no-gui tikz-editor lattice oleafly tex-live-utility freetex quarto",
+      "match": "latex|\\btex\\b|typst"
+    },
+    {
+      "id": "pdf",
+      "name": "PDF tools",
+      "apps": "skim pdfsam-basic pdfcraft pdf-over freepdf stirling-pdf",
+      "match": "\\bpdfs?\\b"
+    },
+    {
+      "id": "ebooks",
+      "name": "E-books and reading",
+      "apps": "calibre readest sigil thorium kiwix october paperback opencomic simple-comic yacreader archivewebpage kindle-comic-converter",
+      "match": "e-?books?|epub|reader"
+    },
+    {
+      "id": "language",
+      "name": "Dictionaries and grammar",
+      "apps": "easydict harper-desktop poedit exelearning",
+      "match": "dictionary|grammar|translat"
+    }
+  ],
+  "developer": [
+    {
+      "id": "editors",
+      "name": "Code editors",
+      "apps": "vscodium zed emacs-app kate geany macvim-app neovide-app qt-creator intellij-idea-oss pycharm-oss codeedit roslynpad",
+      "match": "code editor|text editor|\\bide\\b|neovim|vim\\b|notepad"
+    },
+    {
+      "id": "terminals",
+      "name": "Terminals and SSH",
+      "apps": "ghostty iterm2 kitty wezterm rio tabby contour kaku",
+      "match": "terminal|\\bssh\\b"
+    },
+    {
+      "id": "git",
+      "name": "Git and GitHub",
+      "apps": "github sourcegit gitup-app repobar trailer meld kdiff3 visualdiffer",
+      "match": "\\bgit\\b|github|gitlab|jujutsu|pull requests"
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "apps": "dbeaver-community pgadmin4 postgres-app beekeeper-studio db-browser-for-sqlite elasticvue",
+      "match": "database|\\bsql|redis|postgres|mongodb|elasticsearch|valkey"
+    },
+    {
+      "id": "api",
+      "name": "API and network testing",
+      "apps": "bruno insomnia wireshark-app http-toolkit yaak mockoon mqttx",
+      "match": "\\bapis?\\b|http|graphql|grpc|mqtt|network"
+    },
+    {
+      "id": "containers",
+      "name": "Containers and virtual machines",
+      "apps": "utm podman-desktop rancher freelens headlamp virtualbuddy wsl-manager gns3",
+      "match": "container|docker|kubernetes|virtual machine|\\bvms?\\b"
+    },
+    {
+      "id": "apple",
+      "name": "Xcode and Apple development",
+      "apps": "xcodes-app devcleaner minisim reactotron",
+      "match": "xcode|swift|simulator|\\bios\\b|ipa\\b|\\.car\\b|wwdc|crash reports|provision|localizable"
+    },
+    {
+      "id": "games-dev",
+      "name": "Make games and graphics",
+      "apps": "godot godot-mono gdevelop redot solar2d openframeworks",
+      "match": "game (engine|develop|creat)|creative coding"
+    },
+    {
+      "id": "agents",
+      "name": "Coding agents",
+      "apps": "agentkube",
+      "match": "agent"
+    },
+    {
+      "id": "hardware",
+      "name": "Boards and electronics",
+      "apps": "arduino-ide kicad librepcb serial-studio eez-studio qflipper qmk-toolbox openplc-editor esphome-device-builder advantagescope",
+      "match": "firmware|embedded|uefi|serial|device|keyboard"
+    },
+    {
+      "id": "tools",
+      "name": "Handy developer tools",
+      "apps": "devtoys masscode cmake-app doxygen-app hex-fiend",
+      "match": ""
+    }
+  ],
+  "cli": [
+    {
+      "id": "files",
+      "name": "Find and move files",
+      "apps": "ripgrep fd bat fzf eza zoxide yazi rsync rclone dust wget syncthing restic"
+    },
+    {
+      "id": "shell",
+      "name": "Shell and editing",
+      "apps": "starship tmux neovim helix just tlrc"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "apps": "gh lazygit git-delta git-lfs"
+    },
+    {
+      "id": "media-docs",
+      "name": "Media and documents",
+      "apps": "yt-dlp ffmpeg imagemagick pandoc typst tectonic"
+    },
+    {
+      "id": "system",
+      "name": "System monitors",
+      "apps": "btop htop macmon hyperfine mas"
+    },
+    {
+      "id": "packages",
+      "name": "Python and packages",
+      "apps": "uv pixi micromamba jq"
+    }
+  ],
+  "ai": [
+    {
+      "id": "chat",
+      "name": "Chat with AI",
+      "apps": "jan cherry-studio chatbox anythingllm lobehub open-webui macai witsy ollamac ollama-app deepchat tauritavern rowboat",
+      "match": "chat|assistant|llm client|multiple llm|companion"
+    },
+    {
+      "id": "local",
+      "name": "Run models on your Mac",
+      "apps": "exo llama.cpp osaurus swama unsloth nativ",
+      "match": "local(ly)?\\b.*(model|llm|ai\\b)|inference|llm server|language models|mlx|machine-learning"
+    },
+    {
+      "id": "dictation",
+      "name": "Dictation and transcription",
+      "apps": "handy voiceink buzz whispering opensuperwhisper",
+      "match": "dictat|transcri|speech|voice|whisper|meeting"
+    },
+    {
+      "id": "images",
+      "name": "Images and video with AI",
+      "apps": "upscayl diffusionbee comfy mochi-diffusion",
+      "match": "image|video|stable diffusion|upscal|manga"
+    },
+    {
+      "id": "usage",
+      "name": "Usage and limits",
+      "match": "usage|quota|rate limit|token (count|use)|remaining"
+    },
+    {
+      "id": "coding",
+      "name": "Coding agents",
+      "apps": "opencode-desktop cline-app block-goose hotovo-aider-desk dyad",
+      "match": "cod(e|ing)|claude|codex|worktree|agent|copilot|mcp|usage|token"
+    },
+    {
+      "id": "more",
+      "name": "More AI tools",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "productivity": [
+    {
+      "id": "windows",
+      "name": "Arrange windows",
+      "apps": "rectangle loop amethyst alt-tab dockdoor bettercmdtab flashspace thor phoenix",
+      "match": "window|alt-tab|tiling|spaces|dock\\b"
+    },
+    {
+      "id": "clipboard",
+      "name": "Clipboard",
+      "apps": "maccy clipy flycut",
+      "match": "clipboard|pasteboard"
+    },
+    {
+      "id": "tasks",
+      "name": "Tasks and planning",
+      "apps": "super-productivity anki ganttproject mindwtr",
+      "match": "to-?do|task|reminder|gantt|kanban|planning"
+    },
+    {
+      "id": "calendar",
+      "name": "Calendars and time",
+      "apps": "itsycal calendr meetingbar",
+      "match": "calendar|time ?zone|local times|meeting"
+    },
+    {
+      "id": "focus",
+      "name": "Focus and time tracking",
+      "apps": "selfcontrol breaktimer",
+      "match": "pomodoro|time track|timer|blocker|working time|timeline"
+    },
+    {
+      "id": "money",
+      "name": "Money",
+      "apps": "gnucash actual",
+      "match": "financ|accounting|money|portfolio|invoice"
+    },
+    {
+      "id": "launch",
+      "name": "Launch and automate",
+      "apps": "hammerspoon espanso quicksilver openclip programmabletooltip",
+      "match": "launch|automat|command palette|pie menu|snippet|toolbox"
+    },
+    {
+      "id": "input",
+      "name": "Keyboard, mouse and trackpad",
+      "apps": "karabiner-elements linearmouse scroll-reverser keyboard-cowboy input-source-pro anydrag hotkeyclash macgesture middleclick sanesidebuttons sensiblesidebuttons scoot unnaturalscrollwheels bazecor chrysalis keyty ruswitcher showyedge gonhanh phtv xkey mtmr tactile macmediakeyforwarder qmk-toolbox plover easy-move+resize",
+      "match": "keyboard|mouse|shortcut|input|trackpad|hotkey|key\\b"
+    },
+    {
+      "id": "diagrams",
+      "name": "Diagrams, slides and sheets",
+      "apps": "drawio freeplane freeshow gridcraft deckcraft openboard",
+      "match": "diagram|presentation|spreadsheet|whiteboard|mind map"
+    },
+    {
+      "id": "more",
+      "name": "More for getting things done",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "utilities": [
+    {
+      "id": "menu-bar",
+      "name": "Menu bar",
+      "apps": "hiddenbar thaw swiftbar xbar only-switch datweatherdoe stablebar",
+      "match": "menu ?bar (item|manager|icon|toolbox|custom|status|util|pane)|hide menu"
+    },
+    {
+      "id": "notch",
+      "name": "Put the notch to use",
+      "match": "\\bnotch\\b|dynamic island"
+    },
+    {
+      "id": "monitor",
+      "name": "Watch your Mac’s health",
+      "apps": "stats menumeters neohtop",
+      "match": "monitor(?!s? bright)|temperature|fan speed|cpu|battery|usage|diagnostic"
+    },
+    {
+      "id": "displays",
+      "name": "Screens and brightness",
+      "apps": "monitorcontrol deskpad",
+      "match": "display|brightness|dark mode|light and dark|\\bhud|screen(?!shot| record| captur)"
+    },
+    {
+      "id": "screenshots",
+      "name": "Screenshots and recording",
+      "apps": "kap capso keycastr screendrop annotate drawpen",
+      "match": "screenshot|screen (record|captur|annot)|keystroke|annotation|teleprompter|text (extract|from)|optical character"
+    },
+    {
+      "id": "clean",
+      "name": "Clean up and free space",
+      "apps": "puremac monolingual",
+      "match": "clean|uninstall|disk (space|usage)|junk|storage|language resources|cache"
+    },
+    {
+      "id": "awake",
+      "name": "Keep awake",
+      "apps": "caffeine keepingyouawake jiggler",
+      "match": "awake|sleep"
+    },
+    {
+      "id": "files",
+      "name": "Files, archives and Finder",
+      "apps": "mucommander nimble-commander",
+      "match": "finder|file|archive|7-?zip|folder|rename|quick ?look|thumbnail"
+    },
+    {
+      "id": "backup",
+      "name": "Backup and sync",
+      "apps": "syncthing-app nextcloud duplicati kopiaui vorta seafile-client",
+      "match": "backup|sync|rsync|rclone"
+    },
+    {
+      "id": "phones",
+      "name": "Phones, TV and other devices",
+      "apps": "openmtp home-assistant blink1control",
+      "match": "android|iphone|ios\\b|ipad|bluetooth|smart ?card|usb|device|apple tv|kobo|remarkable|samsung"
+    },
+    {
+      "id": "disks",
+      "name": "Disks and installers",
+      "apps": "etcher raspberry-pi-imager macusb unraid-usb-creator easydmg",
+      "match": "bootable|disk image|\\bsd\\b|ram disk|installer|iso\\b|ventoy|drives"
+    },
+    {
+      "id": "homebrew",
+      "name": "Homebrew helpers",
+      "apps": "applite brewy caskhub wailbrew",
+      "match": "homebrew"
+    },
+    {
+      "id": "more",
+      "name": "More utilities",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "design": [
+    {
+      "id": "draw",
+      "name": "Draw and paint",
+      "apps": "krita inkscape gimp pinta vectorcraft rnote excalidrawz nodebox artcraft",
+      "match": "paint|vector|sketch|graphics editor|excalidraw|voxel|animation|pixel|illustrat|photoshop|image editor"
+    },
+    {
+      "id": "photos",
+      "name": "Photos",
+      "apps": "rawtherapee imageoptim ente flowvision",
+      "match": "photo|raw\\b|image|picture"
+    },
+    {
+      "id": "three-d",
+      "name": "3D and CAD",
+      "apps": "blender freecad solvespace material-maker cadcraft seamly2d",
+      "match": "3d\\b|cad\\b|mesh|texture|model(l)?ing|voxel|material"
+    },
+    {
+      "id": "printing",
+      "name": "3D printing",
+      "apps": "prusaslicer orcaslicer bambu-studio ultimaker-cura creality-print elegoo-slicer qidistudio snapmaker-luban snapmaker-orca",
+      "match": "slic|3d print|creality"
+    },
+    {
+      "id": "ui",
+      "name": "Interfaces, fonts and colors",
+      "apps": "pika openpencil drawbot colour-contrast-analyser free-ruler",
+      "match": "font|colou?r|interface|prototyp|icon|\\bui\\b|design tool|page layout|svg"
+    },
+    {
+      "id": "wallpaper",
+      "name": "Wallpapers",
+      "apps": "equinox",
+      "match": "wallpaper"
+    },
+    {
+      "id": "more",
+      "name": "More for designers",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "media": [
+    {
+      "id": "video-players",
+      "name": "Watch video",
+      "apps": "iina vlc kodi jellyfin moonfin plezy yattee",
+      "match": "video player|media player|iptv|m3u|jellyfin|plex|media streaming|media server|\\btvs?\\b|youtube"
+    },
+    {
+      "id": "music",
+      "name": "Listen to music",
+      "apps": "cog-app clementine museeks psysonic",
+      "match": "music player|music client|radio|lyrics|audiobook|spotify|apple music|podcast|subsonic|ambient"
+    },
+    {
+      "id": "video-edit",
+      "name": "Edit video",
+      "apps": "kdenlive shotcut openshot-video-editor losslesscut gyroflow",
+      "match": "video edit|compositor|stabili|final cut|video craft"
+    },
+    {
+      "id": "convert",
+      "name": "Convert and subtitle",
+      "apps": "handbrake-app mkvtoolnix-app subtitle-edit",
+      "match": "convert|encod|subtitle|\\bmux|rip|mp4"
+    },
+    {
+      "id": "record",
+      "name": "Record and stream",
+      "apps": "obs audacity ontime qlc+",
+      "match": "stream|record|broadcast|webcam|camera"
+    },
+    {
+      "id": "make-music",
+      "name": "Make music",
+      "apps": "musescore mixxx sonic-pi bespoke supercollider beat-link-trigger pluginval",
+      "match": "synth|midi|audio workstation|notation|lilypond|music online|sequenc|algorithmic composition|\\bdj"
+    },
+    {
+      "id": "sound",
+      "name": "Control your Mac’s sound",
+      "apps": "eqmac background-music blackhole-2ch finetune",
+      "match": "equali|volume|audio (router|controller)|per-app|sound and audio|sample rate|bluetooth"
+    },
+    {
+      "id": "tags",
+      "name": "Tags and libraries",
+      "apps": "musicbrainz-picard kid3 mediainfo",
+      "match": "tag|metadata|librar"
+    },
+    {
+      "id": "more",
+      "name": "More for audio and video",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "internet": [
+    {
+      "id": "browsers",
+      "name": "Web browsers",
+      "apps": "firefox brave-browser librewolf zen tor-browser waterfox ladybird lagrange ungoogled-chromium multi",
+      "match": "browser"
+    },
+    {
+      "id": "mail",
+      "name": "Email",
+      "apps": "thunderbird mailspring proton-mail",
+      "match": "e-?mail|gmail|imap"
+    },
+    {
+      "id": "chat",
+      "name": "Chat and calls",
+      "apps": "signal telegram-desktop element jami mattermost zulip rocket-chat jitsi-meet keybase linphone kimis",
+      "match": "messeng|messag|chat|matrix|discord|irc|conferenc|mastodon|bluesky|twitter|nostr|social|voip"
+    },
+    {
+      "id": "news",
+      "name": "News and RSS",
+      "apps": "netnewswire vienna",
+      "match": "rss|news"
+    },
+    {
+      "id": "downloads",
+      "name": "Downloads",
+      "apps": "transmission motrix open-video-downloader",
+      "match": "download|torrent|usenet"
+    },
+    {
+      "id": "share",
+      "name": "Send files",
+      "apps": "localsend cyberduck onionshare rclone-ui twake openlist-app",
+      "match": "transfer|share|sharing|ftp|cloud|webdav"
+    },
+    {
+      "id": "remote",
+      "name": "Remote desktop",
+      "apps": "rustdesk tigervnc",
+      "match": "remote|vnc|screen sharing"
+    },
+    {
+      "id": "proxy",
+      "name": "Proxies and networks",
+      "apps": "clash-mi karing",
+      "match": "proxy|xray|tunnel|clash|ipfs|shadowsocks|pi-hole|network"
+    },
+    {
+      "id": "more",
+      "name": "More for the web",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "security": [
+    {
+      "id": "passwords",
+      "name": "Passwords and two-factor codes",
+      "apps": "keepassxc bitwarden ente-auth proton-pass pallotron-yubiswitch secretive",
+      "match": "password|totp|auth\\b|authenticat"
+    },
+    {
+      "id": "vpn",
+      "name": "VPN",
+      "apps": "protonvpn mullvad-vpn tunnelblick passepartout",
+      "match": "vpn|wireguard|zero-trust"
+    },
+    {
+      "id": "encrypt",
+      "name": "Encrypt files",
+      "apps": "cryptomator veracrypt dangerzone",
+      "match": "encrypt|keybase"
+    },
+    {
+      "id": "guard",
+      "name": "Watch what apps do",
+      "apps": "lulu knockknock blockblock oversight",
+      "match": "firewall|malware|monitor|hijack|persist|processes|connections|security check|privacy"
+    },
+    {
+      "id": "block",
+      "name": "Block ads",
+      "apps": "wblock",
+      "match": "ad[- ]?block"
+    },
+    {
+      "id": "analysis",
+      "name": "Security research",
+      "apps": "cutter iaito zap keystore-explorer threat-dragon",
+      "match": "reverse|scanner|certificate|key store|ssh|platform"
+    },
+    {
+      "id": "more",
+      "name": "More for privacy",
+      "apps": "",
+      "match": ""
+    }
+  ],
+  "games": [
+    {
+      "id": "play",
+      "name": "Play now",
+      "apps": "supertuxkart openttd the-battle-for-wesnoth 0-ad luanti candy-crisis gzdoom runelite vcmi osu",
+      "match": "strategy|shooter|racing|kart|puzzle|voxel|marathon|simulation game|go board"
+    },
+    {
+      "id": "launchers",
+      "name": "Launchers",
+      "apps": "prismlauncher heroic itch moonlight sidequest alcom",
+      "match": "launcher|minecraft|game client|addon|mods?\\b|windows games"
+    },
+    {
+      "id": "emulators",
+      "name": "Emulators",
+      "apps": "retroarch-metal ppsspp-emulator dolphin scummvm-app",
+      "match": "emulat|sideload|flash player|reimplement"
+    },
+    {
+      "id": "stories",
+      "name": "Stories and role-playing",
+      "apps": "twine-app gcs",
+      "match": "fiction|role|mud|dungeon|stories"
+    },
+    {
+      "id": "learn",
+      "name": "Make your own",
+      "apps": "scratch gb-studio",
+      "match": "creator|learn|scratch"
+    },
+    {
+      "id": "more",
+      "name": "More games",
+      "apps": "",
+      "match": ""
+    }
+  ]
+}

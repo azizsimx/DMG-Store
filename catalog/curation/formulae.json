@@ -1,0 +1,322 @@
+{
+  "gromacs": {
+    "name": "GROMACS",
+    "category": "simulation",
+    "summary": "Fast molecular dynamics engine for proteins, lipids, nucleic acids and small molecules.",
+    "repo": "gromacs/gromacs",
+    "run": "gmx --version",
+    "note": "This build runs on the CPU with Arm NEON instructions. It suits setup, short tests and analysis; keep long production runs on a GPU machine."
+  },
+  "lammps": {
+    "name": "LAMMPS",
+    "category": "simulation",
+    "summary": "Classical molecular dynamics for soft matter, coarse-grained and materials models.",
+    "run": "lmp_serial -h"
+  },
+  "packmol": {
+    "name": "Packmol",
+    "category": "simulation",
+    "summary": "Packs molecules into a starting box, for mixed solvents, crowded peptides and membranes.",
+    "run": "packmol"
+  },
+  "votca": {
+    "name": "VOTCA",
+    "category": "simulation",
+    "summary": "Derives coarse-grained potentials from atomistic simulations.",
+    "run": "csg_map --help"
+  },
+  "pymol": {
+    "name": "PyMOL",
+    "category": "molviz",
+    "summary": "Molecular viewer for publication figures, surfaces and movies. This is the open-source edition.",
+    "license": "LicenseRef-PyMOL",
+    "run": "pymol"
+  },
+  "povray": {
+    "name": "POV-Ray",
+    "category": "molviz",
+    "summary": "Ray tracer used by PyMOL, VMD and Avogadro exports for high-quality stills.",
+    "run": "povray --version"
+  },
+  "open-babel": {
+    "name": "Open Babel",
+    "category": "chemistry",
+    "summary": "Converts between more than a hundred chemical file formats and generates 3D structures.",
+    "run": "obabel -H"
+  },
+  "rdkit": {
+    "name": "RDKit",
+    "category": "chemistry",
+    "summary": "Cheminformatics library for fingerprints, descriptors and similarity, with C++ and Python interfaces."
+  },
+  "cp2k": {
+    "name": "CP2K",
+    "category": "chemistry",
+    "summary": "Quantum chemistry and ab initio molecular dynamics for molecules, liquids and solids.",
+    "run": "cp2k.ssmp --version"
+  },
+  "nwchem": {
+    "name": "NWChem",
+    "category": "chemistry",
+    "summary": "Computational chemistry from small molecules to nanostructures.",
+    "run": "nwchem"
+  },
+  "gemmi": {
+    "name": "Gemmi",
+    "category": "chemistry",
+    "summary": "Reads, checks and converts PDB, mmCIF and MTZ files from the command line.",
+    "run": "gemmi --version"
+  },
+  "spglib": {
+    "name": "Spglib",
+    "category": "chemistry",
+    "summary": "Finds crystal symmetry and space groups."
+  },
+  "gnuplot": {
+    "name": "gnuplot",
+    "category": "research",
+    "summary": "Command-driven plotting. Reads .xvg and .dat files directly.",
+    "license": "gnuplot",
+    "run": "gnuplot --version"
+  },
+  "grace": {
+    "name": "Grace",
+    "category": "research",
+    "summary": "The classic plotter for GROMACS .xvg files. Opens through XQuartz.",
+    "run": "xmgrace",
+    "note": "Needs XQuartz to open its window."
+  },
+  "hmmer": {
+    "name": "HMMER",
+    "category": "research",
+    "summary": "Searches sequence databases with profile hidden Markov models.",
+    "run": "hmmsearch -h"
+  },
+  "mafft": {
+    "name": "MAFFT",
+    "category": "research",
+    "summary": "Multiple sequence alignment that stays fast on large sets.",
+    "run": "mafft --version"
+  },
+  "micromamba": {
+    "name": "micromamba",
+    "category": "cli",
+    "summary": "Small, fast conda package manager. DMG Store uses it for the Python science tools.",
+    "run": "micromamba --version"
+  },
+  "uv": {
+    "name": "uv",
+    "category": "cli",
+    "run": "uv --version"
+  },
+  "pixi": {
+    "name": "Pixi",
+    "category": "cli",
+    "run": "pixi --version"
+  },
+  "ripgrep": {
+    "name": "ripgrep",
+    "category": "cli",
+    "run": "rg --version"
+  },
+  "fd": {
+    "name": "fd",
+    "category": "cli",
+    "run": "fd --version"
+  },
+  "bat": {
+    "name": "bat",
+    "category": "cli",
+    "run": "bat --version"
+  },
+  "fzf": {
+    "name": "fzf",
+    "category": "cli",
+    "run": "fzf --version"
+  },
+  "eza": {
+    "name": "eza",
+    "category": "cli",
+    "run": "eza --version"
+  },
+  "zoxide": {
+    "name": "zoxide",
+    "category": "cli",
+    "run": "zoxide --version"
+  },
+  "starship": {
+    "name": "Starship",
+    "category": "cli",
+    "run": "starship --version"
+  },
+  "tmux": {
+    "name": "tmux",
+    "category": "cli",
+    "run": "tmux -V"
+  },
+  "neovim": {
+    "name": "Neovim",
+    "category": "cli",
+    "run": "nvim --version"
+  },
+  "helix": {
+    "name": "Helix",
+    "category": "cli",
+    "run": "hx --version"
+  },
+  "gh": {
+    "name": "GitHub CLI",
+    "category": "cli",
+    "run": "gh --version"
+  },
+  "lazygit": {
+    "name": "lazygit",
+    "category": "cli",
+    "run": "lazygit --version"
+  },
+  "git-delta": {
+    "name": "delta",
+    "category": "cli",
+    "run": "delta --version"
+  },
+  "git-lfs": {
+    "name": "Git LFS",
+    "category": "cli",
+    "run": "git lfs version"
+  },
+  "jq": {
+    "name": "jq",
+    "category": "cli",
+    "run": "jq --version"
+  },
+  "btop": {
+    "name": "btop",
+    "category": "cli",
+    "run": "btop --version"
+  },
+  "htop": {
+    "name": "htop",
+    "category": "cli",
+    "run": "htop --version"
+  },
+  "macmon": {
+    "name": "macmon",
+    "category": "cli",
+    "run": "macmon --version"
+  },
+  "dust": {
+    "name": "dust",
+    "category": "cli",
+    "run": "dust --version"
+  },
+  "tlrc": {
+    "name": "tlrc",
+    "category": "cli",
+    "run": "tldr --version"
+  },
+  "wget": {
+    "name": "wget",
+    "category": "cli",
+    "run": "wget --version"
+  },
+  "rsync": {
+    "name": "rsync",
+    "category": "cli",
+    "run": "rsync --version"
+  },
+  "rclone": {
+    "name": "rclone",
+    "category": "cli",
+    "run": "rclone version"
+  },
+  "restic": {
+    "name": "restic",
+    "category": "cli",
+    "run": "restic version"
+  },
+  "yt-dlp": {
+    "name": "yt-dlp",
+    "category": "cli",
+    "run": "yt-dlp --version"
+  },
+  "ffmpeg": {
+    "name": "FFmpeg",
+    "category": "cli",
+    "run": "ffmpeg -version"
+  },
+  "imagemagick": {
+    "name": "ImageMagick",
+    "category": "cli",
+    "run": "magick -version"
+  },
+  "pandoc": {
+    "name": "Pandoc",
+    "category": "cli",
+    "run": "pandoc --version"
+  },
+  "typst": {
+    "name": "Typst",
+    "category": "cli",
+    "run": "typst --version"
+  },
+  "tectonic": {
+    "name": "Tectonic",
+    "category": "cli",
+    "run": "tectonic --version"
+  },
+  "llama.cpp": {
+    "name": "llama.cpp",
+    "category": "ai",
+    "run": "llama-cli --version"
+  },
+  "mas": {
+    "name": "mas",
+    "category": "cli",
+    "run": "mas version"
+  },
+  "syncthing": {
+    "name": "Syncthing",
+    "category": "cli",
+    "run": "syncthing --version"
+  },
+  "yazi": {
+    "name": "Yazi",
+    "category": "cli",
+    "run": "yazi --version"
+  },
+  "just": {
+    "name": "just",
+    "category": "cli",
+    "run": "just --version"
+  },
+  "hyperfine": {
+    "name": "hyperfine",
+    "category": "cli",
+    "run": "hyperfine --version"
+  },
+  "duckdb": {
+    "name": "DuckDB",
+    "category": "research",
+    "run": "duckdb --version"
+  },
+  "graphviz": {
+    "name": "Graphviz",
+    "category": "research",
+    "run": "dot -V"
+  },
+  "snakemake": {
+    "name": "Snakemake",
+    "category": "research",
+    "run": "snakemake --version"
+  },
+  "nextflow": {
+    "name": "Nextflow",
+    "category": "research",
+    "run": "nextflow -version"
+  },
+  "octave": {
+    "name": "GNU Octave",
+    "category": "research",
+    "run": "octave --version"
+  }
+}

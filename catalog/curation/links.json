@@ -1,0 +1,240 @@
+{
+  "vmd": {
+    "name": "VMD",
+    "category": "molviz",
+    "summary": "Loads, animates and analyzes large biomolecular trajectories, with Tcl scripting and many plugins.",
+    "homepage": "https://www.ks.uiuc.edu/Research/vmd/",
+    "download": "https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD",
+    "license": "UIUC VMD licence",
+    "open": false,
+    "note": "Not open source, but free for non-commercial use, and many labs rely on it. The site asks you to register, then pick the Apple silicon (ARM64) build."
+  },
+  "chimerax": {
+    "name": "UCSF ChimeraX",
+    "category": "molviz",
+    "summary": "Structures, density maps and trajectories with fast rendering and a large command set.",
+    "homepage": "https://www.cgl.ucsf.edu/chimerax/",
+    "download": "https://www.cgl.ucsf.edu/chimerax/download.html",
+    "repo": "RBVI/ChimeraX",
+    "license": "UCSF non-commercial licence",
+    "open": false,
+    "note": "Not open source, but free for non-commercial use, and many labs rely on it. You accept its licence on the download page."
+  },
+  "molecularnodes": {
+    "name": "Molecular Nodes",
+    "category": "molviz",
+    "summary": "Brings PDB structures and MD trajectories into Blender for cinematic renders.",
+    "homepage": "https://bradyajohnston.github.io/MolecularNodes/",
+    "download": "https://extensions.blender.org/add-ons/molecularnodes/",
+    "repo": "BradyAJohnston/MolecularNodes",
+    "note": "A Blender add-on. Install Blender first, then add this from its extensions page."
+  },
+  "molstar": {
+    "name": "Mol* Viewer",
+    "category": "molviz",
+    "summary": "Web viewer behind the PDB site. Opens structures, maps and trajectories in your browser.",
+    "homepage": "https://molstar.org/",
+    "download": "https://molstar.org/viewer/",
+    "repo": "molstar/molstar",
+    "note": "Runs in the browser, so there is nothing to install."
+  },
+  "jmol": {
+    "name": "Jmol",
+    "category": "molviz",
+    "summary": "Java viewer for structures, crystals, orbitals and vibrations.",
+    "homepage": "https://jmol.sourceforge.net/",
+    "download": "https://jmol.sourceforge.net/download/",
+    "repo": "BobHanson/Jmol-SwingJS",
+    "license": "LGPL-2.1",
+    "note": "Needs Java. Temurin, also listed here, works."
+  },
+  "localcolabfold": {
+    "name": "LocalColabFold",
+    "category": "research",
+    "summary": "Runs ColabFold structure prediction on your own machine.",
+    "homepage": "https://github.com/YoshitakaMo/localcolabfold",
+    "download": "https://github.com/YoshitakaMo/localcolabfold#readme",
+    "repo": "YoshitakaMo/localcolabfold",
+    "note": "Follow the macOS steps in its README. Prediction on a Mac is slow for long sequences."
+  },
+  "mlcolvar": {
+    "name": "mlcolvar",
+    "category": "trajectory",
+    "summary": "Learns collective variables from simulation data, ready to use in PLUMED.",
+    "homepage": "https://mlcolvar.readthedocs.io/",
+    "download": "https://github.com/luigibonati/mlcolvar#readme",
+    "repo": "luigibonati/mlcolvar",
+    "note": "A Python package: run “pip install mlcolvar” in your DMG Store science environment."
+  },
+  "mdciao": {
+    "name": "mdciao",
+    "category": "trajectory",
+    "summary": "Contact frequencies and residue neighborhoods from trajectories, in one command.",
+    "homepage": "https://proteinformatics.uni-leipzig.de/mdciao/",
+    "download": "https://github.com/gph82/mdciao#readme",
+    "repo": "gph82/mdciao",
+    "note": "A Python package: run “pip install mdciao” in your DMG Store science environment."
+  },
+  "moltemplate": {
+    "name": "Moltemplate",
+    "category": "simulation",
+    "summary": "Text-based molecule builder for LAMMPS.",
+    "homepage": "https://www.moltemplate.org/",
+    "download": "https://github.com/jewettaij/moltemplate#readme",
+    "repo": "jewettaij/moltemplate",
+    "note": "A Python package: run “pip install moltemplate” in your DMG Store science environment."
+  },
+  "opendmg-aibattleground": {
+    "name": "AI Battleground",
+    "category": "ai",
+    "summary": "Sends one question to many AI models and shows their answers side by side.",
+    "homepage": "https://opendmg.app/apps/aibattleground/",
+    "download": "https://opendmg.app/apps/aibattleground/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-anymodelbot": {
+    "name": "AnyModelBot",
+    "category": "ai",
+    "summary": "AI assistant that runs on your own Mac and works with any model.",
+    "homepage": "https://opendmg.app/apps/anymodelbot/",
+    "download": "https://opendmg.app/apps/anymodelbot/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-badgertop": {
+    "name": "BadgerTop",
+    "category": "utilities",
+    "summary": "Desktop pet: two pixel honey badgers that climb over your windows.",
+    "homepage": "https://opendmg.app/apps/badgertop/",
+    "download": "https://opendmg.app/apps/badgertop/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-macos-agent-smith": {
+    "name": "macOS Agent Smith",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/macos-agent-smith/",
+    "download": "https://opendmg.app/apps/macos-agent-smith/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-misterdownloadmanager": {
+    "name": "MisterDownloadManager",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/misterdownloadmanager/",
+    "download": "https://opendmg.app/apps/misterdownloadmanager/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-nightcap": {
+    "name": "Nightcap",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/nightcap/",
+    "download": "https://opendmg.app/apps/nightcap/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-open-markdown-lane": {
+    "name": "Open Markdown Lane",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/open-markdown-lane/",
+    "download": "https://opendmg.app/apps/open-markdown-lane/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-pearch-ha": {
+    "name": "Pearch HA",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/pearch-ha/",
+    "download": "https://opendmg.app/apps/pearch-ha/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-peerbrush": {
+    "name": "PeerBrush",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/peerbrush/",
+    "download": "https://opendmg.app/apps/peerbrush/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-podlord": {
+    "name": "Podlord",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/podlord/",
+    "download": "https://opendmg.app/apps/podlord/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-r2vault": {
+    "name": "R2Vault",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/r2vault/",
+    "download": "https://opendmg.app/apps/r2vault/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-rusttube": {
+    "name": "RustTube",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/rusttube/",
+    "download": "https://opendmg.app/apps/rusttube/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-sentrio": {
+    "name": "Sentrio",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/sentrio/",
+    "download": "https://opendmg.app/apps/sentrio/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-serverui": {
+    "name": "ServerUI",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/serverui/",
+    "download": "https://opendmg.app/apps/serverui/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-sourcekey": {
+    "name": "SourceKey",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/sourcekey/",
+    "download": "https://opendmg.app/apps/sourcekey/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-squadspeak": {
+    "name": "SquadSpeak",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/squadspeak/",
+    "download": "https://opendmg.app/apps/squadspeak/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  },
+  "opendmg-tableau": {
+    "name": "Tableau",
+    "category": "utilities",
+    "summary": "Listed on opendmg.app, which describes it and has its download.",
+    "homepage": "https://opendmg.app/apps/tableau/",
+    "download": "https://opendmg.app/apps/tableau/",
+    "open": false,
+    "note": "We haven’t found this app’s source code, so we can’t tell its licence. The button opens its page on opendmg.app."
+  }
+}

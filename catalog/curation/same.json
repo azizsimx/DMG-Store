@@ -1,0 +1,8 @@
+{
+  "element": "cask/element",
+  "ente-photos": "cask/ente",
+  "goose": "cask/block-goose",
+  "intellij-idea": "cask/intellij-idea-oss",
+  "mactools": "cask/mactools",
+  "stringz": "cask/stringz"
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "name": "Edit a photo",
+    "category": "design",
+    "type": "photos",
+    "app": "github/darktable-org__darktable"
+  },
+  {
+    "name": "Draw a figure or logo",
+    "category": "design",
+    "type": "draw",
+    "app": "cask/inkscape"
+  },
+  {
+    "name": "Watch any video",
+    "category": "media",
+    "type": "video-players",
+    "app": "cask/iina"
+  },
+  {
+    "name": "Edit a video",
+    "category": "media",
+    "type": "video-edit",
+    "app": "cask/kdenlive"
+  },
+  {
+    "name": "Record my screen",
+    "category": "utilities",
+    "type": "screenshots"
+  },
+  {
+    "name": "Work with PDFs",
+    "category": "writing",
+    "type": "pdf",
+    "app": "cask/skim"
+  },
+  {
+    "name": "Write documents",
+    "category": "writing",
+    "type": "office",
+    "app": "cask/libreoffice"
+  },
+  {
+    "name": "Take notes",
+    "category": "writing",
+    "type": "notes",
+    "app": "cask/joplin"
+  },
+  {
+    "name": "Write a paper in LaTeX",
+    "category": "writing",
+    "type": "latex"
+  },
+  {
+    "name": "Manage references",
+    "category": "research",
+    "type": "references",
+    "app": "cask/zotero"
+  },
+  {
+    "name": "Arrange my windows",
+    "category": "productivity",
+    "type": "windows",
+    "app": "cask/rectangle"
+  },
+  {
+    "name": "Keep my passwords",
+    "category": "security",
+    "type": "passwords",
+    "app": "cask/keepassxc"
+  },
+  {
+    "name": "Free up disk space",
+    "category": "utilities",
+    "type": "clean",
+    "app": "cask/pearcleaner"
+  },
+  {
+    "name": "Send files to a phone",
+    "category": "internet",
+    "type": "share",
+    "app": "cask/localsend"
+  },
+  {
+    "name": "Back up my files",
+    "category": "utilities",
+    "type": "backup",
+    "app": "cask/syncthing-app"
+  },
+  {
+    "name": "Turn speech into text",
+    "category": "ai",
+    "type": "dictation",
+    "app": "cask/handy"
+  },
+  {
+    "name": "Chat with AI privately",
+    "category": "ai",
+    "type": "chat",
+    "app": "cask/ollama-app"
+  },
+  {
+    "name": "Run a simulation",
+    "category": "simulation",
+    "type": "engines"
+  },
+  {
+    "name": "Look at a protein",
+    "category": "molviz",
+    "type": "viewers",
+    "app": "formula/pymol"
+  },
+  {
+    "name": "Dock a molecule",
+    "category": "chemistry",
+    "type": "docking"
+  },
+  {
+    "name": "Analyze a trajectory",
+    "category": "trajectory",
+    "type": "read"
+  },
+  {
+    "name": "Plot my data",
+    "category": "research",
+    "type": "plotting",
+    "app": "conda/matplotlib"
+  },
+  {
+    "name": "Make music",
+    "category": "media",
+    "type": "make-music",
+    "app": "cask/musescore"
+  },
+  {
+    "name": "Play a game",
+    "category": "games",
+    "type": "play",
+    "app": "cask/supertuxkart"
+  }
+]

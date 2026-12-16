@@ -1,0 +1,113 @@
+[
+  {
+    "id": "browse",
+    "name": "Browse the web",
+    "apps": [
+      "cask/firefox",
+      "cask/brave-browser",
+      "cask/zen",
+      "cask/librewolf",
+      "cask/tor-browser",
+      "cask/ungoogled-chromium"
+    ]
+  },
+  {
+    "id": "watch",
+    "name": "Watch and listen",
+    "apps": [
+      "cask/vlc",
+      "cask/iina",
+      "cask/cog-app",
+      "cask/kodi",
+      "cask/background-music",
+      "cask/yattee"
+    ]
+  },
+  {
+    "id": "office",
+    "name": "Write, read and present",
+    "apps": [
+      "cask/libreoffice",
+      "cask/onlyoffice",
+      "cask/skim",
+      "cask/calibre",
+      "cask/coteditor",
+      "cask/pdfsam-basic"
+    ]
+  },
+  {
+    "id": "organize",
+    "name": "Notes and planning",
+    "apps": [
+      "cask/joplin",
+      "cask/logseq",
+      "cask/appflowy",
+      "cask/anki",
+      "cask/super-productivity",
+      "cask/itsycal"
+    ]
+  },
+  {
+    "id": "comfort",
+    "name": "Make macOS nicer",
+    "apps": [
+      "cask/rectangle",
+      "cask/alt-tab",
+      "cask/maccy",
+      "cask/stats",
+      "cask/hiddenbar",
+      "cask/monitorcontrol",
+      "cask/dockdoor",
+      "cask/linearmouse"
+    ]
+  },
+  {
+    "id": "talk",
+    "name": "Mail and chat",
+    "apps": [
+      "cask/signal",
+      "cask/telegram-desktop",
+      "cask/thunderbird",
+      "cask/element",
+      "cask/jitsi-meet"
+    ]
+  },
+  {
+    "id": "create",
+    "name": "Photos, drawing and video",
+    "apps": [
+      "cask/gimp",
+      "cask/inkscape",
+      "cask/krita",
+      "cask/obs",
+      "cask/handbrake-app",
+      "cask/audacity",
+      "cask/kdenlive",
+      "cask/blender"
+    ]
+  },
+  {
+    "id": "safe",
+    "name": "Stay safe",
+    "apps": [
+      "cask/keepassxc",
+      "cask/bitwarden",
+      "cask/lulu",
+      "cask/protonvpn",
+      "cask/cryptomator",
+      "cask/ente-auth"
+    ]
+  },
+  {
+    "id": "files",
+    "name": "Share, back up and clean",
+    "apps": [
+      "cask/localsend",
+      "cask/openmtp",
+      "cask/syncthing-app",
+      "cask/transmission",
+      "cask/puremac",
+      "cask/cyberduck"
+    ]
+  }
+]

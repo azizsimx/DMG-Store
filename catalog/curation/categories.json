@@ -1,0 +1,82 @@
+[
+  {
+    "id": "simulation",
+    "name": "Molecular dynamics",
+    "about": "Engines, force fields, system setup and enhanced sampling."
+  },
+  {
+    "id": "trajectory",
+    "name": "Trajectory analysis",
+    "about": "Turn trajectories into contacts, free energies and state models."
+  },
+  {
+    "id": "molviz",
+    "name": "Molecular visualization",
+    "about": "See structures, trajectories and fields, and render them for papers."
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry and docking",
+    "about": "Docking, cheminformatics and quantum chemistry."
+  },
+  {
+    "id": "research",
+    "name": "Research and data",
+    "about": "Notebooks, statistics, machine learning, imaging and references."
+  },
+  {
+    "id": "writing",
+    "name": "Writing and notes",
+    "about": "LaTeX, Markdown, notes, e-books and PDFs."
+  },
+  {
+    "id": "developer",
+    "name": "Developer tools",
+    "about": "Editors, terminals, databases, Git and API clients."
+  },
+  {
+    "id": "cli",
+    "name": "Command line",
+    "about": "Terminal tools worth having on every Mac."
+  },
+  {
+    "id": "ai",
+    "name": "AI",
+    "about": "Local models, chat clients, dictation and coding agents."
+  },
+  {
+    "id": "productivity",
+    "name": "Productivity",
+    "about": "Windows, clipboards, calendars, tasks and money."
+  },
+  {
+    "id": "utilities",
+    "name": "Mac utilities",
+    "about": "Menu bar, storage, displays, screenshots and system tools."
+  },
+  {
+    "id": "design",
+    "name": "Design and 3D",
+    "about": "Drawing, photos, CAD, 3D and printing."
+  },
+  {
+    "id": "media",
+    "name": "Audio and video",
+    "about": "Players, editors, recorders and music tools."
+  },
+  {
+    "id": "internet",
+    "name": "Internet and chat",
+    "about": "Browsers, mail, messaging, downloads and remote access."
+  },
+  {
+    "id": "security",
+    "name": "Privacy and security",
+    "about": "Passwords, encryption, VPNs and system monitors."
+  },
+  {
+    "id": "games",
+    "name": "Games",
+    "about": "Open-source games, engines and emulators."
+  }
+]

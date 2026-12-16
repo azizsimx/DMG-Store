@@ -1,0 +1,2009 @@
+{
+ "geragarazagh/hex": {
+  "name": "#HEX",
+  "summary": "Color picker: a click on any pixel of the screen copies its HEX code"
+ },
+ "hugocomunica/activity-switchboard": {
+  "name": "Activity Switchboard",
+  "summary": "Apple Silicon menu bar system monitor with app management and fan control"
+ },
+ "AdaEngine/AdaEngine": {
+  "name": "AdaEngine",
+  "summary": "A cross-platform 2D and 3D game engine written in Swift"
+ },
+ "skainguyen1412/adhd-focus-mate": {
+  "name": "ADHD Focus Mate",
+  "summary": "AI focus companion that gently nudges you back on task when distracted"
+ },
+ "mxpalm/AerialSwap": {
+  "name": "AerialSwap",
+  "summary": "Set custom videos as macOS Aerial wallpapers on your desktop and lock screen"
+ },
+ "Insourcia/agent-companion": {
+  "name": "Agent Companion",
+  "summary": "Claude Code session manager with workspace browsing and quota monitoring"
+ },
+ "AgentiLoop/Agent": {
+  "name": "Agent!",
+  "summary": "Native autonomous agent that codes, builds Xcode projects, drives Mac apps via Accessibility, and runs shell tasks with 23 LLM providers or on-device Apple Intelligence"
+ },
+ "Osmait/agentch": {
+  "name": "Agentch",
+  "summary": "Lives in the MacBook notch and shows how much is left of your Claude Code, Codex, Cursor, GitHub Copilot and other AI coding subscriptions, with reset times; no account or servers"
+ },
+ "AmirS2411/agentcut": {
+  "name": "AgentCut",
+  "summary": "Screen recorder for AI agents: an agent drives it over MCP or a local API and gets a video with auto-zoom and step captions, plus a written step-by-step guide"
+ },
+ "stanczykwyatt/ai-footprint": {
+  "name": "AI Footprint",
+  "summary": "Read-only menu bar app that shows the disk, background processes, MCP servers and login items AI coding tools leave on your Mac, with a receipt for every update"
+ },
+ "OlehDemishev/AIHubBar": {
+  "name": "AI Hub Bar",
+  "summary": "Menu bar app for tracking AI service quotas and agent sessions and launching tasks"
+ },
+ "FuyuMikanLab/ai-credit-bar": {
+  "name": "AICreditBar",
+  "summary": "Tracks remaining credit balances across AI API accounts in real time"
+ },
+ "a1murt/airbag": {
+  "name": "Airbag",
+  "summary": "Menu bar app and CLI that snapshots a project before each shell command an AI coding agent runs that can change files, so deleted files and a wiped .env can be undone from the menu bar"
+ },
+ "Mak5er/AirCard": {
+  "name": "AirCard",
+  "summary": "Theme Apple Wallet cards and the lockscreen passcode on iOS, no jailbreak required"
+ },
+ "drumandbytes/airplay-screen": {
+  "name": "airplay-screen",
+  "summary": "Starts and stops AirPlay screen mirroring from the command line, with the menu bar hidden"
+ },
+ "sylearn/AIUsage": {
+  "name": "AIUsage",
+  "summary": "Dashboard for tracking AI subscriptions, quotas, costs, and accounts"
+ },
+ "op7418/AM-Native": {
+  "name": "AM Native",
+  "summary": "Native macOS settings for the Angry Miao AM Infinity .97 mouse — battery, DPI, and button mapping"
+ },
+ "emilwagman/amber-notes": {
+  "name": "Amber Notes",
+  "summary": "Notes app for the Mac"
+ },
+ "1orgar/amr": {
+  "name": "AMR",
+  "summary": "Menu bar server for Apple Music with automatic bit-perfect DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control"
+ },
+ "mortenjust/androidtool-mac": {
+  "name": "Android tool for Mac",
+  "summary": "Utility for one-click mobile screenshots, recordings, and app installs"
+ },
+ "laszlo-farkas/app-anatomy": {
+  "name": "App Anatomy",
+  "summary": "Inspects macOS app bundles, signatures, permissions, and live activity"
+ },
+ "bunnysayzz/AppleAI": {
+  "name": "AppleAi",
+  "summary": "Access multiple AI assistants from your menu bar with one shortcut"
+ },
+ "ZimengXiong/aquarium": {
+  "name": "Aquarium",
+  "summary": "Menu bar utility that keeps your Mac awake with the lid closed"
+ },
+ "davidpraznik/Archivator": {
+  "name": "Archivator",
+  "summary": "Menu bar archive utility for compressing and extracting files by dragging them onto a dial"
+ },
+ "ivoronin/ArchiveMounter": {
+  "name": "ArchiveMounter",
+  "summary": "Mounts archives like disk images"
+ },
+ "neural-beat/atalaya": {
+  "name": "Atalaya",
+  "summary": "Server dashboard that reads metrics over SSH, with no agent or open port"
+ },
+ "wata/AudioAnchor": {
+  "name": "AudioAnchor",
+  "summary": "Keeps the sound output on the device you choose, like your AirPods, and switches it back when the system moves it"
+ },
+ "vgorloff/AUHost": {
+  "name": "AUHost",
+  "summary": "Host AudioUnits v3 plugins"
+ },
+ "kartik-venugopal/aural-player": {
+  "name": "Aural",
+  "summary": "An audio file player for macOS, inspired by Winamp"
+ },
+ "ComputelessComputer/autoprompter": {
+  "name": "AutoPrompter",
+  "summary": "Teleprompter that highlights your script in real time as you speak"
+ },
+ "Carpe-Futurum/autowindow": {
+  "name": "AutoWindow",
+  "summary": "Menu bar app that restores window layouts based on display setups and Mission Control spaces"
+ },
+ "danielsimisi-coder/avakasha": {
+  "name": "Avakasha",
+  "summary": "Keeps disk space free by showing what grows, planning what can go, and moving it to Trash with Undo or to a drive as a verified copy"
+ },
+ "keellab-dev/avatar-studio": {
+  "name": "Avatar Studio",
+  "summary": "Local screen recorder and video editor with animated avatars"
+ },
+ "halitsever/avora-screen-recorder": {
+  "name": "Avora",
+  "summary": "Screen recorder that zooms in on every click, smooths the cursor and adds backgrounds, with captions, camera and an editor"
+ },
+ "Illyism/awake": {
+  "name": "Awake (Illyism)",
+  "summary": "Keeps a Mac awake with the lid closed, with a Control Center toggle, timer, and CLI"
+ },
+ "Mnpn/Azayaka": {
+  "name": "Azayaka",
+  "summary": "Menu bar screen and system-audio recorder that captures any screen or app with its audio, regardless of your output device or volume"
+ },
+ "balance-io/balance-open": {
+  "name": "Balance Open",
+  "summary": "App for all the world's currencies"
+ },
+ "TursiThePanda/bamboo-files": {
+  "name": "Bamboo Files",
+  "summary": "Dual-pane file manager for local files and remote servers, including SFTP and S3"
+ },
+ "ATTILA-KRB/bar27": {
+  "name": "Bar27",
+  "summary": "Menu bar manager that hides icons per app and reveals them with a click, hover, or shortcut"
+ },
+ "bvrtu/bartu": {
+  "name": "Bartu",
+  "summary": "Notch hub for notifications, music, system status, files, clipboard, and AI coding activity"
+ },
+ "PerfectoWeb/Belay": {
+  "name": "Belay",
+  "summary": "Keeps your computer awake while AI agents work, with built-in detection for Claude Code and presets for Codex CLI, Gemini CLI and Cline"
+ },
+ "ahmetmemiguven/Bellcote": {
+  "name": "Bellcote",
+  "summary": "Read and reply to WhatsApp chats from the menu bar, in a native SwiftUI Liquid Glass popover"
+ },
+ "myyccccc/Better-Wacom": {
+  "name": "Better Wacom",
+  "summary": "Per-app ExpressKeys, long-press actions and multi-mode dials for the Wacom Intuos Pro M (2025, PTK-670); more models planned"
+ },
+ "yarin-mag/BetterClip": {
+  "name": "BetterClip",
+  "summary": "Menu bar clipboard manager for snippet storage, history search and global shortcut operations"
+ },
+ "waydabber/BetterDisplay": {
+  "name": "BetterDisplay",
+  "summary": "Display management tool with HiDPI scaling, PiP, and EDID controls"
+ },
+ "pengsrc/BingPaper": {
+  "name": "BingPaper",
+  "summary": "Use Bing daily photo as your wallpaper on macOS"
+ },
+ "truthofmatthew/bower": {
+  "name": "Bower",
+  "summary": "Window and workspace manager for named layouts across multiple displays"
+ },
+ "vladboyarinov1/branchline": {
+  "name": "Branchline",
+  "summary": "A lightweight Git GUI for reviewing diffs, managing branches, and committing changes"
+ },
+ "wata/Breaker": {
+  "name": "Breaker",
+  "summary": "Watches your own launchd jobs, cron jobs, Folder Actions, and SwiftBar plugins, and notifies you when one breaks"
+ },
+ "pedrommcarrasco/Brooklyn": {
+  "name": "Brooklyn",
+  "summary": "Screensaver inspired by Apple's Event on October 30, 2018"
+ },
+ "brookyapp/brooky": {
+  "name": "Brooky",
+  "summary": "Native macOS mixer that blends app and system audio into a virtual mic for calls"
+ },
+ "Significant-Hobbies/browserdaddy": {
+  "name": "browserdaddy",
+  "summary": "Local-first browsing intelligence: cross-browser history archive, attention tracking, link routing"
+ },
+ "schowave/browserdoor": {
+  "name": "Browserdoor",
+  "summary": "Link picker for choosing a Zen space, Chrome profile, or browser"
+ },
+ "s3onghyun/bulchimbeon": {
+  "name": "Bulchimbeon",
+  "summary": "Menu bar tool that keeps your Mac awake while AI agents run, then lets it sleep when done"
+ },
+ "SergeiNikolenko/Burrete": {
+  "name": "Burrete",
+  "summary": "Molecular file workspace with 3D visualization, molecule grid rendering, and structure sketching"
+ },
+ "cemozbeyy/c2d-terminal": {
+  "name": "C2D Terminal",
+  "summary": "Native workspace where Claude Code runs in real PTY terminals beside an editor, a file explorer and a Git panel, with diff review before commit"
+ },
+ "diegobruegger-prog/cablepeek": {
+  "name": "CablePeek",
+  "summary": "Shows USB-C connection speeds at each port and lets you eject connected drives"
+ },
+ "alexandryasukaitisss-cmd/cadence-macos": {
+  "name": "Cadence",
+  "summary": "Keyboard-focused native app for browsing your Apple Music library"
+ },
+ "rafaelSwi/CanYouHearMe": {
+  "name": "CanYouHearMe",
+  "summary": "Lightweight tool for monitoring your own microphone input in real time"
+ },
+ "stepn1k/CapyBar": {
+  "name": "CapyBar",
+  "summary": "Menu bar manager that hides and organizes icons for quick access"
+ },
+ "andyiac/cc-lights": {
+  "name": "CC Lights",
+  "summary": "Traffic lights in the menu bar for Claude Code sessions — see if they're working, waiting, or errored at a glance"
+ },
+ "ChimeHQ/Chime": {
+  "name": "Chime",
+  "summary": "An editor for macOS"
+ },
+ "Clang-error/clangnotch": {
+  "name": "ClangNotch",
+  "summary": "Monitors AI coding agents in the notch and lets you reply or stop risky commands"
+ },
+ "onmyway133/claude-analyst": {
+  "name": "Claude Analyst",
+  "summary": "Menu bar monitor for Claude Code token consumption, costs, and usage patterns in real-time"
+ },
+ "dmelo/claude-code-stats": {
+  "name": "Claude Code Stats",
+  "summary": "Menu bar usage tracker that shows Claude Code limits in real-time"
+ },
+ "farouqaldori/claude-island": {
+  "name": "Claude Island",
+  "summary": "Dynamic Island-style status panel for Claude Code sessions with approvals and chat history"
+ },
+ "botikadar/claude-usage-widget": {
+  "name": "Claude Usage",
+  "summary": "Floating desktop widget for monitoring Claude subscription usage and remaining quota"
+ },
+ "eastonsuo/claude-desktop-usage": {
+  "name": "Claude-Usage",
+  "summary": "A tiny floating widget that shows your Claude.ai usage at a glance without opening the browser"
+ },
+ "Kevin-De-Koninck/Clean-Me": {
+  "name": "Clean-Me",
+  "summary": "Small macOS app that acts as a system cleaner (logs, cache, ...)"
+ },
+ "AlexTkDev/MacOSCleaner": {
+  "name": "Cleaner",
+  "summary": "Cleans caches, temp files, app leftovers, and duplicates with review-before-delete safety"
+ },
+ "didisouzacosta/CleanerXcode": {
+  "name": "CleanerXcode",
+  "summary": "Cleans Xcode caches, DerivedData, archives, and old simulators to free disk space"
+ },
+ "FuzzyIdeas/Cling": {
+  "name": "Cling",
+  "summary": "Instant fuzzy find any file"
+ },
+ "orkunisitmak/clipboardline": {
+  "name": "ClipBoardLine",
+  "summary": "Cross-platform clipboard shelf and library with OCR search, folders, tags, and image tools"
+ },
+ "appdev/ClipDock": {
+  "name": "ClipDock",
+  "summary": "Local-first clipboard shelf for finding, previewing, pinning, and reusing copied content, with device sync and P2P file transfer"
+ },
+ "jishnumahanta/clipivo": {
+  "name": "Clipivo",
+  "summary": "Native macOS clipboard manager with unlimited, searchable history"
+ },
+ "yarasaa/Clippy": {
+  "name": "Clippy",
+  "summary": "Clipboard manager with card-based history, smart content detection, and local AI text tools"
+ },
+ "D3OXY/Cloak": {
+  "name": "Cloak",
+  "summary": "A macOS app that protects privacy during screen sharing"
+ },
+ "xiaohei210509/CodexLoginManager": {
+  "name": "Codex Login Manager",
+  "summary": "Diagnose Codex CLI authentication and restart the OAuth flow in one click"
+ },
+ "hieunc229/CodexModelSwitcher": {
+  "name": "Codex Model Switcher",
+  "summary": "Add, edit, and switch Codex model provider configs from the menu bar"
+ },
+ "Licoy/codex-runway": {
+  "name": "Codex Runway",
+  "summary": "Menu bar monitor for Codex quotas, reset credits, API-equivalent costs, and local session status"
+ },
+ "bob-zebedy/CodexBar": {
+  "name": "CodexBar (bob-zebedy)",
+  "summary": "Menu bar view of your local Codex account status, quotas, token usage, and detailed stats"
+ },
+ "forge-ui/codexdog": {
+  "name": "CodexDog",
+  "summary": "Auto-switch Codex accounts when quota runs out and resume unfinished tasks in the same session"
+ },
+ "kra-mo/CommitEdit": {
+  "name": "CommitEdit",
+  "summary": "A native macOS commit message editor"
+ },
+ "zagahr/Conferences.digital": {
+  "name": "Conferences.digital",
+  "summary": "Video browser for talks from developer conferences"
+ },
+ "macmade/Console": {
+  "name": "Console",
+  "summary": "macOS console application"
+ },
+ "tdeverx/contained-app": {
+  "name": "Contained",
+  "summary": "Native SwiftUI control surface for Apple's container CLI to run and manage Linux containers"
+ },
+ "NSEvent/xbox-controller-mapper": {
+  "name": "ControllerKeys",
+  "summary": "System-wide gamepad mapper that converts controller input into keyboard shortcuts, mouse actions, macros, scripts, and system commands"
+ },
+ "geragarazagh/copia": {
+  "name": "Copia",
+  "summary": "Clipboard manager that keeps every copy and pastes several at once or one by one"
+ },
+ "halinskiy/Corder": {
+  "name": "Corder",
+  "summary": "Local meeting recorder with speaker-separated transcription, no meeting bot required"
+ },
+ "kyletaylor94/CoreDataBrowser": {
+  "name": "CoreDataBrowser",
+  "summary": "Inspect Core Data, SwiftData, and UserDefaults for any iOS Simulator device"
+ },
+ "AndreyPudov/core-eq": {
+  "name": "CoreEQ",
+  "summary": "System-wide equalizer that applies to whatever app is playing — no virtual audio driver, nothing left behind when it's not running"
+ },
+ "fulldecent/corelocationcli": {
+  "name": "CoreLocationCLI",
+  "summary": "Get the physical location of your device and prints it to standard output"
+ },
+ "buresdv/Cork": {
+  "name": "Cork",
+  "summary": "A fast GUI for Homebrew written in SwiftUI"
+ },
+ "adamorad/csv-quick-look": {
+  "name": "CSV Quick Look",
+  "summary": "Quick Look extension that previews CSV files as a spreadsheet"
+ },
+ "hridaya423/cue": {
+  "name": "Cue",
+  "summary": "Field-aware clipboard that selects the relevant part of a copied item when you paste"
+ },
+ "kwd421/macOS_Cursie": {
+  "name": "Cursie",
+  "summary": "Customize macOS system cursors with imported Windows cursor themes"
+ },
+ "wang-builds/cutword": {
+  "name": "CutWord",
+  "summary": "AI-powered editor for cutting talking-head videos by editing transcribed text"
+ },
+ "maoxiaoke/d-switch": {
+  "name": "D-Switch",
+  "summary": "Menu bar utility for moving the mouse cursor between displays"
+ },
+ "yuzeguitarist/Deck": {
+  "name": "Deck",
+  "summary": "Privacy-focused macOS clipboard management tool"
+ },
+ "mamiksik/Desktop-Profiles": {
+  "name": "Desktop Profiles",
+  "summary": "An innovative desktop/window manager for macOS"
+ },
+ "FernandoWahl/deskweb": {
+  "name": "DeskWeb",
+  "summary": "Turns web pages into live macOS wallpapers with widgets"
+ },
+ "MattSenter/despacer": {
+  "name": "Despacer",
+  "summary": "Fixes whitespace in copied Claude Code and Codex text so long terminal commands paste intact"
+ },
+ "ten50-nl/detour": {
+  "name": "Detour",
+  "summary": "Automatically routes links to browsers by content, source app, history, and workspace"
+ },
+ "Gdewilde/devpulse": {
+  "name": "DevPulse",
+  "summary": "Menu bar memory monitor for developers that groups RAM by app and project and shows which local LLMs fit"
+ },
+ "islandboymv/devtop": {
+  "name": "Devtop",
+  "summary": "Developer-focused system monitor for managing processes, projects, and ports"
+ },
+ "XRSec/DFU-Tools": {
+  "name": "DFU-Tools",
+  "summary": "Restore, reboot, and repair Apple Silicon, T2, and supported iPhone and iPad devices"
+ },
+ "macmade/Diagnostics": {
+  "name": "Diagnostics",
+  "summary": "System diagnostic report viewer for macOS application crash analysis"
+ },
+ "nshi/dimsum": {
+  "name": "Dimsum",
+  "summary": "Dims background windows to highlight your current focus"
+ },
+ "noxan/diskly": {
+  "name": "Diskly",
+  "summary": "Fast disk space analyzer with visual charts to find large files and folders"
+ },
+ "Hitesh-Sisara/DisplayLatch": {
+  "name": "DisplayLatch",
+  "summary": "Control external monitor brightness over DDC, reconnect monitors left black after sleep and disconnect displays without unplugging"
+ },
+ "Kwpolska/DisplayMenu": {
+  "name": "DisplayMenu",
+  "summary": "Simple (bare-bones) macOS menubar extra to apply display presets"
+ },
+ "saihgupr/DMGMaker": {
+  "name": "DMG Maker",
+  "summary": "Tool for creating polished DMG installers"
+ },
+ "KeepCoolCH/DockAMP": {
+  "name": "DockAMP",
+  "summary": "Docker-based local web stack manager for Apache or Nginx, PHP, and databases"
+ },
+ "chdominguez/DockDesk": {
+  "name": "DockDesk",
+  "summary": "Enables two independent displays through a single Dell WD19 dock cable"
+ },
+ "nick-friedrich/dockfinity": {
+  "name": "DockFinity",
+  "summary": "Manage multiple Dock profiles with ease on macOS"
+ },
+ "XiCheng148/Dockit": {
+  "name": "Dockit",
+  "summary": "An application that can dock any window to the edge of the screen"
+ },
+ "mertdurukan/docklane": {
+  "name": "Docklane",
+  "summary": "Menu bar window switcher with live previews of every open window"
+ },
+ "yihui-dev/docklock-yihui": {
+  "name": "DockLock",
+  "summary": "Keeps the Dock on the displays you choose in multi-monitor setups"
+ },
+ "xiaogdgenuine/Doll": {
+  "name": "Doll",
+  "summary": "A mac app to help monitor your app badges！"
+ },
+ "dotbrainhq/dotpen": {
+  "name": "dotPen",
+  "summary": "Markdown reader and review workspace for AI-generated docs with direct agent feedback"
+ },
+ "HasBrain/MacOS-DPIManager": {
+  "name": "DPIManager",
+  "summary": "Utility to enable HiDPI (Retina scaling) on external monitors using IOKit"
+ },
+ "Assim-Genshi/drag.on": {
+  "name": "Drag.on",
+  "summary": "A drag-and-drop shelf for storing files, summoning them anywhere, and converting images instantly"
+ },
+ "maralski/drama-studio": {
+  "name": "Drama Studio",
+  "summary": "Runs the Drama 3 text-to-speech model locally on Apple silicon"
+ },
+ "taeStyle/Dranslate": {
+  "name": "Dranslate",
+  "summary": "Menu bar translator that displays selected-text translations beside the text"
+ },
+ "fikretkdincer/droplet": {
+  "name": "Droplet",
+  "summary": "Menu bar Pomodoro timer and focus tool"
+ },
+ "bastian-js/dropnote": {
+  "name": "DropNote",
+  "summary": "A minimalist macOS app for quick notes directly in the menu bar"
+ },
+ "dstudiolabs/ds-ailimitcontrol": {
+  "name": "DS AiLimitControl",
+  "summary": "Shows the remaining weekly and 5-hour Claude and ChatGPT (Codex) subscription limits in the menu bar, using the existing Claude Code and Codex sign-in"
+ },
+ "dstudiolabs/ds-bytecontrol": {
+  "name": "DS ByteControl",
+  "summary": "Menu bar monitor for current network speed and daily and monthly data usage that warns when the Mac is on a phone's mobile data"
+ },
+ "dstudiolabs/ds-notsleep": {
+  "name": "DS NotSleep",
+  "summary": "Keeps a MacBook working with the lid closed by disabling system sleep, while the built-in display turns off"
+ },
+ "dstudiolabs/ds-printscreen": {
+  "name": "DS PrintScreen",
+  "summary": "Area screenshot tool with arrow, box, pen, highlighter and text tools, a frozen screen while selecting and a draggable thumbnail"
+ },
+ "dstudiolabs/ds-talkprint": {
+  "name": "DS TalkPrint",
+  "summary": "Push-to-talk dictation: hold ⌥, speak, release, and the text is typed at the cursor, with on-device Whisper recognition"
+ },
+ "dstudiolabs/ds-winportsoft": {
+  "name": "DS WinPortSoft",
+  "summary": "Wine-based launcher for Windows games with Steam support, a cover-art library, separate bottles and a choice of D3DMetal, DXMT or DXVK graphics"
+ },
+ "powerwolf543/DuplicateFinder": {
+  "name": "Duplicate Finder",
+  "summary": "Finder for duplicate files with matching names"
+ },
+ "ApolloZhu/Dynamic-Dark-Mode": {
+  "name": "Dynamic Dark Mode",
+  "summary": "Dark mode automation tool"
+ },
+ "ExpTechTW/EasyDisplay": {
+  "name": "EasyDisplay",
+  "summary": "Menu bar tool that boosts XDR displays to 1000 nits on ordinary content, colors unchanged"
+ },
+ "xs0521/EasyYeelight": {
+  "name": "EasyYeelight",
+  "summary": "Unofficial software, easy to operate and control Yeelight bulbs"
+ },
+ "josejuanqm/ECheck": {
+  "name": "ECheck",
+  "summary": "Small tool to validate epub files for macOS"
+ },
+ "sameerbajaj/EnhancedSkills": {
+  "name": "EnhancedSkills",
+  "summary": "Native macOS manager for AI skills with evaluation, validation, and one-click fixes"
+ },
+ "gokturkgocen/Eqlume": {
+  "name": "EqLume",
+  "summary": "System-wide equalizer that listens to current playback and automatically applies the best-matching EQ curve"
+ },
+ "Gentatsu/exeunt": {
+  "name": "Exeunt",
+  "summary": "Menu bar utility that quits an app when its last window closes"
+ },
+ "vp-k/explorer-for-mac": {
+  "name": "Explorer",
+  "summary": "Native macOS file manager inspired by Windows 11 File Explorer"
+ },
+ "xiaohk/FaceData": {
+  "name": "Face Data",
+  "summary": "macOS application used to auto-annotate landmarks from a video"
+ },
+ "HasBrain/FaceUnlock": {
+  "name": "FaceUnlock",
+  "summary": "Unlock your computer with face recognition — free, offline, no extra hardware needed"
+ },
+ "KrisWonka/FanShift": {
+  "name": "FanShift",
+  "summary": "Menu bar fan control that cycles through your own temperature-to-fan-speed curves with a global hotkey"
+ },
+ "m13v/fazm": {
+  "name": "Fazm",
+  "summary": "Voice-controlled AI agent built with accessibility and screen capture tools"
+ },
+ "TREAFREE/FileIsland": {
+  "name": "File Island",
+  "summary": "Convert images, videos, audio, and entire folders locally by dragging them to the top of your screen"
+ },
+ "FileMintApp/FileMint": {
+  "name": "FileMint",
+  "summary": "Finder extension for creating files from templates and managing them via the context menu"
+ },
+ "taeStyle/FileTidy": {
+  "name": "FileTidy",
+  "summary": "Automatically sorts files and photos into folders by type, size, date, and photo content"
+ },
+ "davidpraznik/Filetor": {
+  "name": "Filetor",
+  "summary": "Dual-pane file manager with folder comparison, image tools, and archive support"
+ },
+ "depthsky2016/filewise": {
+  "name": "Filewise",
+  "summary": "File manager that uses AI and OCR to suggest names based on file contents"
+ },
+ "myyccccc/Finder-Grouping-Assistant": {
+  "name": "Finder Grouping Assistant",
+  "summary": "Menu bar app that applies your chosen grouping and sorting to every Finder window automatically"
+ },
+ "rocavence/Findly-app": {
+  "name": "Findly",
+  "summary": "Menu bar app that opens a Finder-style file drawer from any screen edge"
+ },
+ "jack1231222/finish-inbox": {
+  "name": "FinishInbox",
+  "summary": "Menu bar inbox for completed coding-agent tasks with persistent unread counters per project"
+ },
+ "Mortennn/FiScript": {
+  "name": "FiScript",
+  "summary": "Execute custom scripts from the MacOS context menu (CTRL+click) in Finder"
+ },
+ "alfital2/FlicKey": {
+  "name": "FlicKey",
+  "summary": "Catches text typed in the wrong keyboard layout, converts it back, and switches the input source automatically"
+ },
+ "gfazioli/floppeek": {
+  "name": "Floppeek",
+  "summary": "Quick Look extension that previews Amiga .adf disk images as a Workbench-style file listing"
+ },
+ "gityeop/FlowClip": {
+  "name": "FlowClip",
+  "summary": "Lightweight search-as-you-type clipboard manager"
+ },
+ "mrahmadt/footbridge": {
+  "name": "Footbridge",
+  "summary": "Connects AI assistants to native Mac apps through MCP"
+ },
+ "abolfazl-moeini/FreeMacDroid": {
+  "name": "FreeMacDroid",
+  "summary": "Mount Android phones in Finder over USB to browse and manage files"
+ },
+ "depthsky2016/freshen": {
+  "name": "Freshen",
+  "summary": "Updates every app in /Applications from its own feed, Homebrew, GitHub or the App Store, with 3-day rollback and a hand-checked app directory"
+ },
+ "geragarazagh/fully": {
+  "name": "Fully",
+  "summary": "Window maximizer: a double-click on the title bar fills the screen with the window, and the window keeps that size when dragged"
+ },
+ "ProxedService/gameping-mac": {
+  "name": "GamePing",
+  "summary": "Menu bar app that pauses AWDL to reduce ping spikes in online games"
+ },
+ "laszlo-farkas/gesture-window": {
+  "name": "Gesture Window",
+  "summary": "Manage windows, volume, and brightness with trackpad gestures"
+ },
+ "sailjkeee/gestures-and-scroll": {
+  "name": "Gestures & Scroll",
+  "summary": "Reverse mouse scrolling independently of the trackpad, map multitouch gestures, and draw shapes to launch apps"
+ },
+ "Kevin-De-Koninck/Get-It": {
+  "name": "Get It",
+  "summary": "Video and audio downloader for many websites"
+ },
+ "groundwater/GhostVM": {
+  "name": "GhostVM",
+  "summary": "Virtual machine manager for isolated workspaces, snapshots, and portable VM bundles"
+ },
+ "nicolas-arsenault/gitflow": {
+  "name": "GitFlow",
+  "summary": "Professional-grade Git GUI application"
+ },
+ "chobitsX/githalo": {
+  "name": "GitHalo",
+  "summary": "Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync board, dedicated Worktree workspace, interactive rebase, 3-way conflict editor, hunk staging, and unified Stash/Shelf"
+ },
+ "ad/GithubListener": {
+  "name": "GithubListener",
+  "summary": "Simple app that will notify about new commits to watched repositories"
+ },
+ "WillSuo-Github/GitPico": {
+  "name": "GitPico",
+  "summary": "Git GUI for managing repositories, reviewing changes, committing, and resolving conflicts"
+ },
+ "eonist/GitSync": {
+  "name": "GitSync",
+  "summary": "Minimalistic Git client for Mac"
+ },
+ "monsterminister/gklets": {
+  "name": "Gklets",
+  "summary": "Turn shell commands into macOS desktop widgets for clock, weather, calendar and system info"
+ },
+ "jonnyoo/glance": {
+  "name": "Glance",
+  "summary": "Unlock your Mac at a glance through on-device face recognition in a dynamic island-style notch interface — no typing or Touch ID needed"
+ },
+ "brentc22/glint": {
+  "name": "Glint",
+  "summary": "Screenshot and recording tool that detects and blurs sensitive information before sharing"
+ },
+ "Campfire7/graphis": {
+  "name": "Graphis",
+  "summary": "Generate images from text prompts locally on Apple silicon with the open MOSS-Image model"
+ },
+ "Enzoo404/gravitybox": {
+  "name": "GravityBox",
+  "summary": "Menu bar monitor for Antigravity quotas, live generation stats, and API cost estimates"
+ },
+ "geragarazagh/grids": {
+  "name": "Grids",
+  "summary": "Grid overlay: halves, quarters, thirds, the golden ratio and an 8-pt grid over the whole screen; clicks pass through"
+ },
+ "efim0v/grove": {
+  "name": "Grove",
+  "summary": "Gives each feature its own workspace of Git worktrees from several repositories for parallel Claude Code sessions, and moves sessions between Claude accounts"
+ },
+ "CodySchrank/gSwitch": {
+  "name": "gSwitch",
+  "summary": "macOS status bar app that allows control over the gpu on dual gpu macbooks"
+ },
+ "zalewskigrzegorz/gzyms": {
+  "name": "Gzyms",
+  "summary": "Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze"
+ },
+ "isnow890/halo": {
+  "name": "halo",
+  "summary": "Menu bar tool for cursor-aware display brightness and HiDPI scaling"
+ },
+ "baseguard/hangar": {
+  "name": "Hangar",
+  "summary": "Isolates AI coding agents in virtual machines to protect your Mac"
+ },
+ "harkhowalia-1/Harbor": {
+  "name": "Harbor",
+  "summary": "Runs iPhone and iPad apps as native Mac apps on Apple silicon"
+ },
+ "patwalls/headroom": {
+  "name": "Headroom",
+  "summary": "Live menu bar monitor for Claude usage with session and weekly quota progress plus reset countdowns"
+ },
+ "PeytonNowlin/Headroom": {
+  "name": "Headroom",
+  "summary": "Quota island beside the screen notch showing how much usage you have left on Claude, Codex, Grok, and Cursor — tiny dots at a glance, draining rings on hover, and full quota windows, reset countdowns, and local spend when you clic"
+ },
+ "neelrocketbots/helmr": {
+  "name": "Helmr",
+  "summary": "Menu bar app that turns a Mac into a self-hosted GitHub Actions runner and manages its status"
+ },
+ "kitlangton/Hex": {
+  "name": "Hex",
+  "summary": "Voice transcription tool, press and hold a hotkey to transcribe speech and paste the result anywhere"
+ },
+ "hiddify/hiddify-app": {
+  "name": "Hiddify",
+  "summary": "Proxy and VPN client for many protocols, with simple one-tap setup"
+ },
+ "rvarunrathod/HiFidelity": {
+  "name": "HiFidelity",
+  "summary": "An offline audiophile music player built with the BASS audio library and TagLib"
+ },
+ "jrainlau/himi-recorder": {
+  "name": "Himi Recorder",
+  "summary": "Stealth screen recorder with region capture and MP4 export"
+ },
+ "priyevsingh/hmunmawi": {
+  "name": "Hmunmawi",
+  "summary": "A free, open-source command center for indie makers that shows what you won, what to watch, and what to do next"
+ },
+ "geragarazagh/holdq": {
+  "name": "HoldQ",
+  "summary": "Quit protection: ⌘Q quits an app only when held for a second"
+ },
+ "holzcloud/holzBar": {
+  "name": "holzBar",
+  "summary": "Menu bar manager with profiles, hotkeys, automation, widgets, and system readouts, forked from Ice"
+ },
+ "surfine/HomePlay": {
+  "name": "HomePlay",
+  "summary": "A 3D desk pet with a pair of eyes that sits on the desktop and shows CarPlay from an iPhone"
+ },
+ "sercanatalik/hop-remote-launcher": {
+  "name": "Hop (sercanatalik)",
+  "summary": "Menu bar launcher for connecting to remote Mac, Windows, and Linux computers"
+ },
+ "zjy4fun/HotkeyLauncher": {
+  "name": "HotkeyLauncher",
+  "summary": "Assign global hotkeys to any app and launch them from anywhere"
+ },
+ "huggingface/chat-macOS": {
+  "name": "HuggingChat",
+  "summary": "Native chat interface for open-source language models"
+ },
+ "HyperTray/hypertray": {
+  "name": "HyperTray",
+  "summary": "Shows USB connections, ping latency, website uptime, and shell script output in the menu bar"
+ },
+ "cavaldos/Ice": {
+  "name": "Ice (cavaldos)",
+  "summary": "Actively maintained fork with Ice Bar, notch support and themes"
+ },
+ "raphaelhanneken/icnscomposer": {
+  "name": "Icns Composer",
+  "summary": "Create retina icons for macOS"
+ },
+ "WicioW/inverted-cursor": {
+  "name": "InvertedCursor",
+  "summary": "Menu bar utility that inverts the mouse pointer's colors against its background"
+ },
+ "jono-shaw/iRemote": {
+  "name": "iRemote",
+  "summary": "Turn an Apple TV Siri Remote into a wireless Mac input device"
+ },
+ "harshwardhangalande/Iris": {
+  "name": "Iris",
+  "summary": "Menu bar eye-care app with 20-20-20 breaks and smart rest reminders"
+ },
+ "Zac-Garby/iTunes-Graphs": {
+  "name": "iTunes Graphs",
+  "summary": "macOS app to visualise your iTunes library as graphs"
+ },
+ "trulyronak/itunesconnect": {
+  "name": "iTunesConnect",
+  "summary": "macOS app to let you access iTunesConnect"
+ },
+ "brianmichel/Juice": {
+  "name": "Juice",
+  "summary": "Make your battery information a bit more interesting"
+ },
+ "logicplanes/kaeso": {
+  "name": "Kaeso"
+ },
+ "hatashiro/kawa": {
+  "name": "Kawa",
+  "summary": "Better input source switcher for macOS"
+ },
+ "aonez/Keka": {
+  "name": "Keka",
+  "summary": "Keka is a full featured file archiver, as easy as it can be"
+ },
+ "tasselx/Keyden": {
+  "name": "Keyden",
+  "summary": "A clean and elegant macOS menu bar TOTP authenticator"
+ },
+ "kurtcz/KeyFlag": {
+  "name": "KeyFlag",
+  "summary": "Shows the current keyboard layout as a flag, waving flag or coat of arms, and can remember the layout for each app"
+ },
+ "insidegui/KeyframesPlayer": {
+  "name": "Keyframes Player",
+  "summary": "Preview player for animations built with Facebook's Keyframes framework"
+ },
+ "OlixIgnacious/keyholdr": {
+  "name": "Keyholdr",
+  "summary": "Lightweight and secure key storage manager"
+ },
+ "Acckion/Keylane": {
+  "name": "Keylane",
+  "summary": "Keyboard launcher for apps, files, clipboard history, and system tools"
+ },
+ "LONAHOM23/KeyTandem": {
+  "name": "KeyTandem",
+  "summary": "Automatically switches input sources per app and opens apps or folders with global shortcuts"
+ },
+ "davidpraznik/Konverter": {
+  "name": "Konverter",
+  "summary": "Menu bar image converter and optimizer for converting, compressing, and stripping metadata"
+ },
+ "krewbot-organization/LocalMuse": {
+  "name": "Krewbot",
+  "summary": "Open-source Muse alternative that runs on your Mac instead of Meta's servers, with native Mac and iPhone apps, approval cards and git-versioned Markdown memory"
+ },
+ "missuo/kumone": {
+  "name": "Kumone",
+  "summary": "A native NetEase Cloud Music client built with SwiftUI and Sparkle auto-updates"
+ },
+ "TheAlexRay/kumquat": {
+  "name": "Kumquat",
+  "summary": "Menu bar file converter with drag-and-drop tools for media, documents, and more"
+ },
+ "vishaltelangre/Kyapchar": {
+  "name": "Kyapchar",
+  "summary": "Simple screen and microphone audio recorder for macOS"
+ },
+ "christianmusumeci00/Lampo": {
+  "name": "Lampo",
+  "summary": "Brings Apple's on-device model to the text you select, the window you're using and your clipboard, with one shortcut in any app"
+ },
+ "zheltukheen/lanfi": {
+  "name": "LanFi",
+  "summary": "Native macOS Wi-Fi analyzer and network diagnostic tool with device scanning and security checks"
+ },
+ "trey-a-12/LaunchBack": {
+  "name": "LaunchBack",
+  "summary": "An alternative implementation of the classic Launchpad (pre-Tahoe)"
+ },
+ "kristof12345/Launchpad": {
+  "name": "LaunchpadPlus",
+  "summary": "Enhanced and customizable Launchpad replacement"
+ },
+ "yuhua-chen/LayerX": {
+  "name": "LayerX",
+  "summary": "Intuitive app to display transparent images on screen"
+ },
+ "Abbos29/laylakqor": {
+  "name": "Laylakqor",
+  "summary": "Desktop snow animation with weather effects, an interactive snowman, and a focus timer"
+ },
+ "Vic3z/LazyTune": {
+  "name": "LazyTune",
+  "summary": "Lightweight menu bar per-app audio mixer with Zero-Touch Passthrough and universal media key control (F7/F8/F9) for web and desktop players"
+ },
+ "TejasKathuria/LightBoard": {
+  "name": "LightBoard",
+  "summary": "Add stunning lighting effects to your MacBook's backlit keyboard"
+ },
+ "smol-ninja/little-brain": {
+  "name": "littlebrain",
+  "summary": "Menu bar app tracking local Codex chats and unread replies"
+ },
+ "ggml-org/LlamaBarn": {
+  "name": "LlamaBarn",
+  "summary": "A menu bar app to easily install, run, and access local LLMs on your Mac"
+ },
+ "e7711bbear/Localizations": {
+  "name": "Localizations",
+  "summary": "Localization file manager for Xcode .strings files"
+ },
+ "mark-yuken/LocationPilot": {
+  "name": "LocationPilot",
+  "summary": "Simulate an iPhone's GPS location from your Mac, as a fixed point or a route drawn on a map at a set pace, using Xcode's devicectl"
+ },
+ "hieunc229/loco": {
+  "name": "Loco",
+  "summary": "Creates local domains that route to localhost or any HTTP/HTTPS URL for development"
+ },
+ "madeyexz/louisa-wifi": {
+  "name": "Louisa Wi-Fi",
+  "summary": "Menu bar app that connects to any Louisa Coffee's Wi-Fi, handling each store's different password"
+ },
+ "murlexander/louppe-media-culler": {
+  "name": "Louppe",
+  "summary": "Photo viewer and sorter for JPEG and RAW folders: choose keepers with the keyboard and copy them without a library import"
+ },
+ "Xc1Ym/LumaDock": {
+  "name": "LumaDock",
+  "summary": "Apple Silicon Switch game launcher for player-provided game files"
+ },
+ "petterblaasmo/lun": {
+  "name": "Lun",
+  "summary": "A lightweight browser with vertical tabs, spaces, and split view"
+ },
+ "nonml/LuxCurve": {
+  "name": "LuxCurve",
+  "summary": "Ambient-light adaptive display brightness and color temperature control"
+ },
+ "mamal72/lyricsify-mac": {
+  "name": "lyricsify",
+  "summary": "Simple Spotify lyrics viewer menu bar app for macOS in Swift"
+ },
+ "iliyami/MacClean": {
+  "name": "Mac Clean",
+  "summary": "Open-source cleaner that removes junk, scans for malware, uninstalls apps completely, and visualizes disk usage"
+ },
+ "SuveenE/mac-input-stats": {
+  "name": "Mac Input Stats",
+  "summary": "Input activity tracker for keyboard, mouse, and trackpad usage statistics"
+ },
+ "alexanderpuschkinberlin/Mac-Monologue": {
+  "name": "Mac-Monologue",
+  "summary": "One-key video of yourself or your screen, with green screen, pause/resume, and on-device subtitles"
+ },
+ "dragstor/mac-sound-fix": {
+  "name": "mac-sound-fix",
+  "summary": "Mac Sound Re-Enabler"
+ },
+ "alexrel/macamp": {
+  "name": "MacAmp",
+  "summary": "Native macOS music player that recreates the classic Winamp 2.95 experience"
+ },
+ "Moonif/MacBox": {
+  "name": "MacBox",
+  "summary": "Manager for 86Box virtual machines"
+ },
+ "bylinxx/MacCalendar": {
+  "name": "MacCalendar",
+  "summary": "Menu bar calendar with lunar dates, holidays, and system events"
+ },
+ "andyhuo520/MacCheck": {
+  "name": "MacCheck",
+  "summary": "Hardware inspection tool for used Mac trading, with interactive tests for keyboard, screen, camera, and more, plus PDF/PNG report export"
+ },
+ "macfanpro/macfanpro": {
+  "name": "MacFanPro",
+  "summary": "免费开源的风扇控制工具，提供菜单栏界面与命令行两种方式，适配 Apple Silicon，无订阅、无遥测。"
+ },
+ "ljmng7/MacMix": {
+  "name": "MacMix",
+  "summary": "Menu bar audio mixer for system volume, devices, microphone, and per-app sound"
+ },
+ "ddlmanus/MacOptimizer": {
+  "name": "MacOptimizer",
+  "summary": "Powerful macOS System Optimization and Management Tool"
+ },
+ "bruiselea/MAcordion": {
+  "name": "MAcordion",
+  "summary": "Turns a laptop into a playable accordion — open and close the display to work the bellows and play notes with the keyboard"
+ },
+ "nks-hub/nks-macpad": {
+  "name": "MacPad",
+  "summary": "Tabbed text editor with draft recovery"
+ },
+ "misswell/MacPilot": {
+  "name": "MacPilot",
+  "summary": "Menu bar companion that auto-hides, closes, or quits idle apps based on per-app rules you define, cutting distractions from mail, chat, social, and browser apps"
+ },
+ "taeStyle/Maekbak": {
+  "name": "Maekbak",
+  "summary": "Menu bar system monitor that shows Mac health and app resource use at a glance"
+ },
+ "shincurry/Maria": {
+  "name": "Maria",
+  "summary": "macOS native app/widget for aria2 download tool"
+ },
+ "jimyag/mcga": {
+  "name": "MCGA",
+  "summary": "Clipboard parser that watches the clipboard, runs parsers, and shows results in a popover and auto popup"
+ },
+ "pixel-point/media-downloader": {
+  "name": "Media Downloader",
+  "summary": "Video downloader for thousands of sites powered by yt-dlp"
+ },
+ "Zonghang-FU/Meeting-Me": {
+  "name": "Meeting Me",
+  "summary": "Local AI meeting assistant for recording, transcription, translation, and suggested answers"
+ },
+ "stanczykwyatt/memo-export": {
+  "name": "Memo Export",
+  "summary": "Exports Voice Memos recordings as audio plus Markdown notes with timestamped transcripts, adding only new memos each run"
+ },
+ "oceanix-pr/Memozia": {
+  "name": "Memozia",
+  "summary": "Local-first AI meeting assistant for transcription, summaries, and action items"
+ },
+ "nvzqz/Menubar-Colors": {
+  "name": "Menubar Colors",
+  "summary": "macOS app for convenient access to the system color panel"
+ },
+ "samirpatil2000/mesmer": {
+  "name": "Mesmer",
+  "summary": "Dictation and text-rewriting tool with a floating toolbar"
+ },
+ "juanfraguirao/metanoia-clean": {
+  "name": "Metanoia Clean",
+  "summary": "Free, open-source macOS system cleaner and disk space manager"
+ },
+ "rokartur/Micmute": {
+  "name": "Micmute",
+  "summary": "Toggling microphone mute in any app"
+ },
+ "xw-meow/mie-iconner": {
+  "name": "mie-iconner",
+  "summary": "Set a custom image as a folder icon, with one-click revert"
+ },
+ "nmsn/minimax-bar": {
+  "name": "MiniMaxBar",
+  "summary": "MiniMax usage monitor with quota tracking in the menu bar"
+ },
+ "maria-rcks/miri": {
+  "name": "miri",
+  "summary": "Keyboard-first tiling window manager inspired by niri"
+ },
+ "az-13/mirrorcord": {
+  "name": "Mirrorcord",
+  "summary": "See and control a USB-connected iPhone in a window, for Macs that can't run iPhone Mirroring"
+ },
+ "gigaptera/modafinil": {
+  "name": "Modafinil",
+  "summary": "Menu bar tool to keep your device awake while AI agents run, with toggle and config"
+ },
+ "gusibi/MoliShot": {
+  "name": "MoliShot",
+  "summary": "Screenshot and annotation tool with OCR, scrolling capture, and a screenshot shelf"
+ },
+ "LayerMakerLab/mouthy": {
+  "name": "Mouthy",
+  "summary": "Offline voice dictation that types wherever your cursor is, with no account or cloud"
+ },
+ "akinalpfdn/MovApp": {
+  "name": "MovApp",
+  "summary": "A lightweight Launchpad alternative"
+ },
+ "simonsruggi/MRRDock": {
+  "name": "MRRDock",
+  "summary": "Menu bar tracker for monthly recurring revenue that aggregates subscriptions from Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar, Dodo Payments, and Gumroad"
+ },
+ "xy-tuoren/MSnip": {
+  "name": "MSnip",
+  "summary": "Lightweight screenshot and screen recording tool with annotation, pinning, scrolling capture, offline OCR, and in-place translation. ()"
+ },
+ "xzzz9097/Muse": {
+  "name": "Muse",
+  "summary": "Spotify controller with TouchBar support"
+ },
+ "ryan-helou/MusicNotch": {
+  "name": "Music Notch",
+  "summary": "Notch music controls with album art and a live equalizer for Spotify and Apple Music"
+ },
+ "degritsenko/muty": {
+  "name": "muty",
+  "summary": "Native SSH client with saved sessions and a two-pane SFTP browser over the same connection"
+ },
+ "10xChengTu/mux0": {
+  "name": "Mux0",
+  "summary": "Tabbed and split terminal with a sidebar showing live AI agent status for Claude Code, OpenCode, and Codex"
+ },
+ "naman14/Muzei-macOS": {
+  "name": "Muzei",
+  "summary": "Muzei wallpaper app for macOS"
+ },
+ "zchan0/MyUsage": {
+  "name": "MyUsage",
+  "summary": "Unified usage monitor for Claude Code, Codex, Cursor, and Antigravity across devices"
+ },
+ "killian31/NailBiteMenu": {
+  "name": "NailBiteMenu",
+  "summary": "Real-time local and private detection of nail-biting"
+ },
+ "COD3P4N/NanoTab": {
+  "name": "NanoTab",
+  "summary": "Quickly browse and switch between desktop windows from the menu bar"
+ },
+ "arslanbasharat-o-o/NearByDrop": {
+  "name": "Nearby Drop",
+  "summary": "Quick Share file transfer between Mac, Android, and compatible Windows devices"
+ },
+ "bow-swift/nef-plugin": {
+  "name": "nef",
+  "summary": "Xcode extension for exporting selected code as snippets"
+ },
+ "pr4th4meshh/net-meter": {
+  "name": "NetMeter",
+  "summary": "Menu bar monitor for live upload and download speeds"
+ },
+ "stanczykwyatt/next-departures": {
+  "name": "Next Departures",
+  "summary": "Live next departures for the bus and train stops you pick, with delays, cancellations and alerts, from any GTFS-realtime feed"
+ },
+ "isaiasmatewos/night-shift-control": {
+  "name": "Night Shift Control",
+  "summary": "Menu bar controller for Night Shift with per-app exceptions"
+ },
+ "scade-platform/Nimble": {
+  "name": "Nimble",
+  "summary": "Lightweight local code editor"
+ },
+ "joshjon/nocturnal": {
+  "name": "Nocturnal",
+  "summary": "Display dimming and Night Shift tuning tool"
+ },
+ "insidegui/NoiseBuddy": {
+  "name": "NoiseBuddy",
+  "summary": "Control the listening mode on your AirPods Pro in the Touch Bar or Menu Bar"
+ },
+ "DeepanshuMishraa/nootch": {
+  "name": "nootch",
+  "summary": "Small expandable overlay that shows AI usage limits and agent activity across Claude, Codex, Cursor, and more while you keep working"
+ },
+ "macmade/Notarize": {
+  "name": "Notarize",
+  "summary": "Notarization status monitoring tool for macOS, supporting multiple developer accounts"
+ },
+ "hyderay/notch": {
+  "name": "Notch",
+  "summary": "Shows live Codex CLI and Claude Code activity in the MacBook notch with a hover-revealed session list"
+ },
+ "systemAdmin-ai/NotchDeck": {
+  "name": "NotchDeck",
+  "summary": "Floating control panel in the notch for system monitoring and app shortcuts"
+ },
+ "jariz/Noti": {
+  "name": "Noti",
+  "summary": "Receive Android notifications on your mac (with PushBullet)"
+ },
+ "chessper53/NotificationNanny": {
+  "name": "NotificationNanny",
+  "summary": "Customize notification banner position, size, colors, and animation"
+ },
+ "rareram/NudgeLine": {
+  "name": "NudgeLine",
+  "summary": "Displays calendar events and reminders on a slim screen-edge timeline"
+ },
+ "LNPANDY/NX2Apple": {
+  "name": "NX2Apple",
+  "summary": "Builds and launches native Apple silicon apps from your own Nintendo Switch game dumps"
+ },
+ "geragarazagh/ocr": {
+  "name": "OCR",
+  "summary": "Screen text recognition: the text of any selected area of the screen is copied to the clipboard"
+ },
+ "Wcowin/OneClip": {
+  "name": "OneClip",
+  "summary": "Professional clipboard manager with history, quick paste, OCR, and local-first privacy"
+ },
+ "synth-inc/onit": {
+  "name": "Onit",
+  "summary": "An AI chat sidebar that can dock to any app on your Mac!"
+ },
+ "haren724/open-wallpaper-engine-mac": {
+  "name": "Open Wallpaper Engine",
+  "summary": "Live wallpapers for the Mac"
+ },
+ "Wooden-Robot/OpenFire": {
+  "name": "OpenFire",
+  "summary": "An ultra-smooth, \"select-to-pop\" circular menu tool for macOS"
+ },
+ "01wil/OpenGestures": {
+  "name": "OpenGestures",
+  "summary": "Maps trackpad and Magic Trackpad gestures to custom actions"
+ },
+ "seemoo-lab/openhaystack": {
+  "name": "OpenHaystack",
+  "summary": "Open-source tracker for finding Bluetooth devices through Apple's Find My network"
+ },
+ "es-kumagai/OpenTerminal": {
+  "name": "OpenTerminal",
+  "summary": "Tool for opening folders in Finder and Terminal together"
+ },
+ "Orkas-AI/Orkas": {
+  "name": "Orkas",
+  "summary": "Local-first multi-agent desktop application where a Commander coordinates specialist agents for research, coding, data analysis, documents, and media"
+ },
+ "KrauseFx/overkill-for-mac": {
+  "name": "Overkill",
+  "summary": "Stop iTunes from opening when you connect your iPhone"
+ },
+ "tddworks/Overmind": {
+  "name": "Overmind",
+  "summary": "Monitor Cloudflare usage, costs, and limits, with alerts before free-tier quotas run out"
+ },
+ "sanvibyfish/OwlWhisper": {
+  "name": "OwlWhisper",
+  "summary": "Fully offline voice input tool with hotkey-to-speak workflow and local transcription"
+ },
+ "Mieraidihaimu/pagehum": {
+  "name": "Pagehum",
+  "summary": "Turns web pages, PDFs, and text into speech for listening"
+ },
+ "luffy2095/pandapal": {
+  "name": "PandaPal",
+  "summary": "A desktop panda that alerts you when coding agents need input and reminds you to take breaks"
+ },
+ "myyccccc/PanelRest": {
+  "name": "PanelRest",
+  "summary": "Turns a Mini-LED or OLED display truly black while the Mac keeps running"
+ },
+ "nexobe/paneshare": {
+  "name": "Paneshare",
+  "summary": "Share individual windows between Macs as native windows"
+ },
+ "hollowbit-dev/pause-anything": {
+  "name": "Pause Anything",
+  "summary": "Menu bar app that pauses any offline Mac or Wine game with one key, even cutscenes and games with no pause button"
+ },
+ "Moore-developers/pax-connect-app": {
+  "name": "Pax Connect",
+  "summary": "Proxy client with smart routing, privacy protection, AI network diagnostics, and token costs"
+ },
+ "athlan20/peek": {
+  "name": "Peek",
+  "summary": "Menu bar app for system monitoring, disk space analysis, and app uninstallation"
+ },
+ "Fermium/peel-good-inc": {
+  "name": "Peel Good Inc.",
+  "summary": "Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support"
+ },
+ "fif7y/pelmet": {
+  "name": "Pelmet",
+  "summary": "Hide the menu bar icons you don't need and slide them back in on hover, click, or a keyboard shortcut"
+ },
+ "hridaya423/perry": {
+  "name": "Perry",
+  "summary": "Ask how to do something in any app, and Perry points at the button from the notch, or clicks it for you"
+ },
+ "danielyaa5/photo-review": {
+  "name": "Photo Review",
+  "summary": "Review iCloud Photos storage, compress large videos, or delete unwanted media"
+ },
+ "watzon/pindrop": {
+  "name": "Pindrop",
+  "summary": "A menu bar dictation app that converts speech to text offline and privately"
+ },
+ "lukakerr/Pine": {
+  "name": "Pine",
+  "summary": "A modern MacOS markdown editor"
+ },
+ "nickustinov/pinster-macos": {
+  "name": "Pinster",
+  "summary": "A menu bar app for quick access to pinned websites"
+ },
+ "Lyle-xub/PiPanel": {
+  "name": "PiPanel",
+  "summary": "Turn any real window into an interactive picture-in-picture overlay you can click, scroll, and type in"
+ },
+ "eslamalii/pix": {
+  "name": "Pix",
+  "summary": "Tiny Touch Bar pixel robot that reacts to your day and follows AI agents"
+ },
+ "geragarazagh/pixlift": {
+  "name": "Pixlift",
+  "summary": "Screenshots and screen recording, plus text and color from the screen; each capture is saved, copied to the clipboard, or both"
+ },
+ "piratepxl/pizzinu": {
+  "name": "Pizzinu",
+  "summary": "Desktop sticky notes with paper-like aesthetics, native experience, and privacy focus"
+ },
+ "sindresorhus/Plash": {
+  "name": "Plash",
+  "summary": "Make any website your desktop wallpaper"
+ },
+ "shahidhussain/platen-reader": {
+  "name": "Platen Reader",
+  "summary": "Lightweight local ebook reader that opens books directly, with no library or account required"
+ },
+ "klar-run/plenty": {
+  "name": "Plenty",
+  "summary": "Honest Mac cleaner and performance monitor focused on real issues, not needless cleanup"
+ },
+ "Astrofrogger/pluck": {
+  "name": "Pluck",
+  "summary": "Download video and music from YouTube, Spotify, Apple Music links, and almost any website"
+ },
+ "AlexMC/pocket-deck": {
+  "name": "Pocket Deck",
+  "summary": "Floating virtual Stream Deck+ that runs your plugins without the connected hardware"
+ },
+ "stanczykwyatt/podcast-export": {
+  "name": "Podcast Export",
+  "summary": "Exports your Apple Podcasts subscriptions as OPML for other podcast apps, plus your listening history as Markdown notes and CSV"
+ },
+ "sksareen/point": {
+  "name": "Point",
+  "summary": "Native open-source AI voice input and screen pointing tool that combines voice and screenshots"
+ },
+ "smcnab1/pokelet": {
+  "name": "Pokelet",
+  "summary": "Native animated cursor characters with click effects and optional sounds"
+ },
+ "chattymin/PokeTokenBar": {
+  "name": "PokeTokenBar",
+  "summary": "Turn AI coding tokens into a Pokémon companion in the menu bar — hatch, evolve, and collect while tracking Claude Code, Codex & Gemini CLI usage"
+ },
+ "xiaokaRepo/PortPup": {
+  "name": "PortPup",
+  "summary": "Ultra-lightweight (~650 KB) native AppKit menu bar port manager that inspects listening processes and stops them gracefully"
+ },
+ "postgresgui/postgresgui": {
+  "name": "PostgresGUI",
+  "summary": "A native PostgreSQL client"
+ },
+ "nivohavi/primesnap": {
+  "name": "PrimeSnap",
+  "summary": "Lightweight screenshot beautifier for macOS: capture, frame, annotate, redact, and copy"
+ },
+ "microsoft/Procexp-Mac": {
+  "name": "ProcExp",
+  "summary": "Inspect running apps with a live process tree and detailed system metrics"
+ },
+ "Davin-X/project-purge": {
+  "name": "Project Purge",
+  "summary": "Developer disk cleaner for build files and caches, with GUI and command-line interfaces"
+ },
+ "nikhilsh/PSIBar": {
+  "name": "PSIBar",
+  "summary": "Quickly hacked up PSI macOS status bar app"
+ },
+ "rustycamper/pullbull": {
+  "name": "PullBull",
+  "summary": "Keyboard-first menu bar app for viewing GitHub PRs, issues, and Projects boards"
+ },
+ "puppyone-ai/puppyone-desktop": {
+  "name": "PuppyOne",
+  "summary": "A local-first workspace where you and your AI work on the same files"
+ },
+ "aliaksandryasiukatsis/purrcore": {
+  "name": "PurrCore",
+  "summary": "Shows CPU load in the menu bar by animating a photo or GIF of your pet"
+ },
+ "soonxf/Qind": {
+  "name": "Qind",
+  "summary": "Menu bar toolkit bundling screenshots, screen recording, clipboard, hotkeys, and input switching"
+ },
+ "andreygaag/quickbrowser": {
+  "name": "QuickBrowser",
+  "summary": "A lightweight link router that lets you pick a browser or auto-route URLs by pattern"
+ },
+ "alexrosenfeld10/Quickeys": {
+  "name": "Quickeys",
+  "summary": "Quick dropdown note-taking tool"
+ },
+ "nikevdok/QuickTranslateMac": {
+  "name": "QuickTranslateMac",
+  "summary": "Provides quick language translation, directly from the menu bar"
+ },
+ "skundu42/quill": {
+  "name": "Quill",
+  "summary": "Fast, system-wide voice typing that places polished text wherever you are writing"
+ },
+ "hridaya423/quill": {
+  "name": "Quill",
+  "summary": "A Markdown editor where Claude Code, Codex or Cursor edits your draft in place, and you keep or revert each change"
+ },
+ "MeowkingCP/QuotaDot": {
+  "name": "QuotaDot",
+  "summary": "Menu bar quota companion for Codex and Claude — view remaining quota, reset times, and current activity at a glance"
+ },
+ "bcanozgur/quota-warmer": {
+  "name": "QuotaWarmer",
+  "summary": "Monitor and auto-warm Claude Code and Codex CLI quota windows so they're ready when you are"
+ },
+ "simonsruggi/RamDock": {
+  "name": "RamDock",
+  "summary": "Menu bar monitor for live RAM and CPU usage, with per-process controls and one-click quit"
+ },
+ "stanczykwyatt/reading-list-export": {
+  "name": "Reading List Export",
+  "summary": "Exports your Safari Reading List as Markdown, a bookmarks file for read-later apps and an Instapaper-style CSV"
+ },
+ "hunterphillips/realign": {
+  "name": "Realign",
+  "summary": "Save and restore window layouts, auto-applying them when external monitors connect or disconnect"
+ },
+ "cnazk/recall-mac": {
+  "name": "Recall",
+  "summary": "Clipboard manager with on-device semantic search — finds copies by meaning, guards credentials"
+ },
+ "akmittal/reclaim": {
+  "name": "Reclaim",
+  "summary": "Lightweight system optimizer for cleaning junk files, uninstalling apps, and analyzing disk space"
+ },
+ "Dimillian/RedditOS": {
+  "name": "RedditOS",
+  "summary": "A SwiftUI Reddit client for macOS"
+ },
+ "shivvaaxx/Reel": {
+  "name": "Reel",
+  "summary": "Native macOS video and image downloader for 1,000+ websites"
+ },
+ "krutikJain/relaycat": {
+  "name": "Relaycat",
+  "summary": "Menu bar app that runs several Claude desktop accounts, switches between them in one click, brings chats along and shows each account's session and weekly limits"
+ },
+ "teologov/ReqRes": {
+  "name": "ReqRes",
+  "summary": "Native macOS app to monitor, debug, and mock HTTP(S) requests and responses"
+ },
+ "porco-rs/resume-bar": {
+  "name": "Resume Bar",
+  "summary": "Locally saves and quickly resumes Claude Code and Codex sessions from the menu bar"
+ },
+ "MhmdEssB/retinalift": {
+  "name": "RetinaLift",
+  "summary": "Retina-sharp text on 1440p external monitors, with automatic HDR and full brightness for full-screen video"
+ },
+ "stanczykwyatt/right-folder": {
+  "name": "Right Folder",
+  "summary": "Folders open in Finder, recent folders and favorites beside every Open and Save dialog, one click or a shortcut away"
+ },
+ "woofwoofinc/rktmachine": {
+  "name": "RktMachine",
+  "summary": "Menu bar macOS app for running rkt in a macOS hypervisor CoreOS VM"
+ },
+ "Bouliw/fcpxml-roughcut": {
+  "name": "Roughcut",
+  "summary": "Turns talking-head footage into a rough cut for Final Cut Pro, with on-device Whisper transcription and cuts chosen by a local or cloud model of your choice"
+ },
+ "aluz123/rover": {
+  "name": "Rover",
+  "summary": "Fast file search that understands plain English, typos and dates, with Quick Look and undo"
+ },
+ "swiftyfinch/Rugby": {
+  "name": "Rugby",
+  "summary": "🏈 Cache CocoaPods for faster rebuild and indexing Xcode project"
+ },
+ "RobinVivant/runout-bar": {
+  "name": "Runout Bar",
+  "summary": "Menu bar monitor for Claude and Codex quotas, usage rate, and remaining time"
+ },
+ "riboseinc/cryptode-mac": {
+  "name": "rvc-mac",
+  "summary": "Ribose VPN Client macOS Menu App"
+ },
+ "unreadcode/sail": {
+  "name": "Sail",
+  "summary": "Menu bar proxy client powered by sing-box, with TUN mode, subscriptions, and rule-based routing"
+ },
+ "apitlekays/Sajda": {
+  "name": "Sajda",
+  "summary": "Prayer time tool with unobtrusive menu bar access"
+ },
+ "htsecurity/sbtfix": {
+  "name": "sbtfix",
+  "summary": "Menu bar control for Sony headphones: noise cancelling, ambient sound, Speak-to-Chat, battery"
+ },
+ "InsaneArts/Scene": {
+  "name": "Scene",
+  "summary": "Sync macOS, terminal, editor, and CLI themes, with one-click restoration of original settings"
+ },
+ "stanczykwyatt/scilook": {
+  "name": "SciLook",
+  "summary": "Quick Look extension that previews NWB, HDF5, MATLAB .mat and NumPy files with their structure and a plot"
+ },
+ "billthefarmer/audiotools": {
+  "name": "Scope",
+  "summary": "Audio Oscilloscope"
+ },
+ "ayenora/screen-loupe": {
+  "name": "Screen Loupe",
+  "summary": "Small native magnifier for zooming into any part of the screen"
+ },
+ "bubble-wu/screen2gif": {
+  "name": "screen2gif",
+  "summary": "Menu bar app and CLI that turn a screen recording into a GIF, keeping changed frames, shortening pauses and auto-cropping"
+ },
+ "eShok93/ScrollFix": {
+  "name": "ScrollFix",
+  "summary": "Keeps trackpad scrolling natural and mouse-wheel scrolling classic"
+ },
+ "atuuuuuuu/Scrollr": {
+  "name": "Scrollr",
+  "summary": "Menu bar tool that reverses external mouse scrolling while preserving trackpad settings"
+ },
+ "neilalexander/seaglass": {
+  "name": "Seaglass",
+  "summary": "A truly native  client for macOS"
+ },
+ "AlexPerathoner/Sessions": {
+  "name": "Sessions",
+  "summary": "Safari extension to save your working sessions"
+ },
+ "aimen08/shotx": {
+  "name": "ShotX",
+  "summary": "Keyboard-first capture tool for screenshots, recording, GIF export, annotation, and searchable history"
+ },
+ "rept0rix/show-bar": {
+  "name": "Show Bar",
+  "summary": "Windows-style Command-Tab window switcher with live thumbnails, Dock hover previews, window snapping, clipboard history, and a screenshot shelf"
+ },
+ "johnbean393/Sidekick": {
+  "name": "Sidekick",
+  "summary": "Chat with a local LLM on macOS using your files — no extra setup"
+ },
+ "gaptriko/SilentAirDrop": {
+  "name": "SilentAirDrop",
+  "summary": "Prevent Finder from auto-opening the Downloads folder after receiving files via AirDrop"
+ },
+ "k33ssa/SimpleScreenTab": {
+  "name": "SimpleScreenTab",
+  "summary": "Free, lightweight window switcher that improves Cmd+Tab on multi-monitor setups"
+ },
+ "tryskilly/skilly": {
+  "name": "Skilly",
+  "summary": "An AI learning companion for creative software that watches your screen, talks you through tasks, and points at UI elements"
+ },
+ "lttxzmj/sleepwing": {
+  "name": "Sleepwing",
+  "summary": "Privacy-first companion that watches over your coding agents while they work and turns their verified working time into bounded breaks, nudging you back only when your input is needed"
+ },
+ "rokoov/smorza": {
+  "name": "Smorza",
+  "summary": "Per-app volume mixer to adjust, mute, and choose audio output devices"
+ },
+ "sonor-studio/Sonor": {
+  "name": "Sonor",
+  "summary": "Privacy-first, on-device voice-to-text transcription and AI text processing powered by MLX — everything runs locally and offline"
+ },
+ "wlzh/sound-guard-mac": {
+  "name": "Sound Guard",
+  "summary": "One-way output-volume guard that mutes the system after long inactivity and never restores it without a click"
+ },
+ "DenisVisualStudio/SpaceGlance": {
+  "name": "SpaceGlance",
+  "summary": "Shows used and free space of every disk in the menu bar (ring, bar or numbers) and in desktop widgets"
+ },
+ "coreyhaines31/spare": {
+  "name": "Spare",
+  "summary": "Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close"
+ },
+ "zhuhaow/SpechtLite": {
+  "name": "SpechtLite",
+  "summary": "Rule-based proxy app for macOS"
+ },
+ "AmethystineAlpaca/speech-wingman": {
+  "name": "Speech Wingman",
+  "summary": "Fully offline speech companion that nudges you when your words match rules you set"
+ },
+ "LumingYin/SpeedReader": {
+  "name": "Speed Reader",
+  "summary": "Read faster with the power of silencing vocalization with SpeedReader"
+ },
+ "alokdhir/spinwin": {
+  "name": "SpinWin",
+  "summary": "Rotate any window by any angle — 90° increments, arbitrary angles, or continuous spin"
+ },
+ "fabiusBile/Spotify4BigSur": {
+  "name": "Spotify4BigSur",
+  "summary": "Spotify widget for Notification Center"
+ },
+ "magicelk235/spyglass": {
+  "name": "Spyglass",
+  "summary": "Quick Look enhancer for Google Workspace stub files — shows real document previews instead of raw JSON for .gdoc, .gsheet, and more"
+ },
+ "Camponotus-vagus/Squeeze7z": {
+  "name": "Squeeze7z",
+  "summary": "Recompresses folders and archives into smaller 7z files after verifying content and size"
+ },
+ "taeStyle/Sseuksak": {
+  "name": "Sseuksak",
+  "summary": "Schedules junk-file cleanup to free disk space without permanently deleting user files"
+ },
+ "Rayhanson-Git/stanza": {
+  "name": "Stanza",
+  "summary": "Shows word-synced Spotify and Apple Music lyrics on the desktop and lock screen"
+ },
+ "srimanachanta/Stasis": {
+  "name": "Stasis",
+  "summary": "Smart battery menu bar tool for real-time power metrics and charge limit control"
+ },
+ "zhanghucheng/stepcast": {
+  "name": "StepCast",
+  "summary": "Menu bar capture tool that turns screen clicks into annotated step-by-step guides with privacy blur and HTML, PDF, or WebM export. ()"
+ },
+ "LumingYin/StickyNotes": {
+  "name": "StickyNotes",
+  "summary": "A Windows 10-esque Sticky Notes app implemented in AppKit"
+ },
+ "VGEAREN/Stockbar": {
+  "name": "Stockbar",
+  "summary": "Menu bar stock tracker for A-share, Hong Kong, and US markets"
+ },
+ "geragarazagh/stt": {
+  "name": "STT",
+  "summary": "Dictation app: speech is recognized on the Mac by a local model, and the text appears where the cursor is"
+ },
+ "carlostapiacl/subele": {
+  "name": "Subele",
+  "summary": "Raises the system volume above 100% without an audio driver, using process taps and a lookahead limiter that prevents clipping"
+ },
+ "RohiRIK/SummonOS": {
+  "name": "SummonOS",
+  "summary": "Native macOS control layer for AI agents, with system access and reversible settings changes"
+ },
+ "Sunnyyoung/Suohai": {
+  "name": "Suohai",
+  "summary": "Audio device lock for macOS"
+ },
+ "shobhit99/SuperIsland": {
+  "name": "SuperIsland",
+  "summary": "Interactive notch island with live widgets for media, battery, weather, calendar, and notifications"
+ },
+ "jutsuhq/swapjutsu-seedance-character-swap": {
+  "name": "Swapjutsu",
+  "summary": "Replace a person in a video clip while preserving the original camera, motion, and timing"
+ },
+ "linrol/swapr-trans": {
+  "name": "SwaprTrans",
+  "summary": "Translate selected text in place with a global macOS shortcut"
+ },
+ "conrader/swarmhub": {
+  "name": "SwarmHub",
+  "summary": "Open-source Grok Bot alternative that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent chat bots on your own machine or an SSH server"
+ },
+ "Jintin/Swimat": {
+  "name": "Swimat",
+  "summary": "Swimat is an Xcode plug-in to format your Swift code"
+ },
+ "xiamiyu123/Swooshy": {
+  "name": "Swooshy",
+  "summary": "Trackpad gesture and shortcut tool for quick window actions with customizable mappings"
+ },
+ "Atanur/sysbar": {
+  "name": "Sysbar",
+  "summary": "Toolbox for quick utilities around the MacBook notch or in the menu bar"
+ },
+ "sindresorhus/System-Color-Picker": {
+  "name": "System Color Picker",
+  "summary": "The macOS color picker as an app with more features"
+ },
+ "Jarvis322/macos-sysdata": {
+  "name": "System Data",
+  "summary": "Reveal what is really inside \"System Data\" and delete it, item by item"
+ },
+ "RoadToDream/SzContext": {
+  "name": "SzContext",
+  "summary": "Add context menu to macOS Finder"
+ },
+ "Bouliw/takeline": {
+  "name": "Takeline",
+  "summary": "Fork of Textream that follows your voice in French and English, all on your Mac"
+ },
+ "alex09x/tako": {
+  "name": "Tako",
+  "summary": "Terminal with a session sidebar, tiled and floating panes, and search across every tab's history, on a Rust engine with a Metal renderer"
+ },
+ "jettoai/tally": {
+  "name": "Tally",
+  "summary": "Menu bar AI subscription overview with a smart launcher that routes each session to the account with the most remaining quota"
+ },
+ "zxfccmm4/tamio": {
+  "name": "Tamio",
+  "summary": "Cross-platform server manager combining SSH terminal, monitoring, SFTP, and AI operations"
+ },
+ "heyadam/tango": {
+  "name": "Tango",
+  "summary": "Interactive UI design and prototyping tool with visual logic nodes and live previews"
+ },
+ "ProxymanApp/TCPViewer": {
+  "name": "TCP Viewer",
+  "summary": "Captures and inspects network packets on macOS"
+ },
+ "DabuSoft-pl/tendbar": {
+  "name": "Tendbar",
+  "summary": "Menu bar app for monitoring Claude Code sessions, permissions, usage, and activity"
+ },
+ "subpop/Terminal": {
+  "name": "Terminal",
+  "summary": "Native terminal emulator built with SwiftUI and SwiftTerm"
+ },
+ "HlaKarki/thoughts": {
+  "name": "Thoughts",
+  "summary": "A lightweight notes app for capturing text, tasks, and images in a screen-edge panel"
+ },
+ "aonetimeusername/thrum": {
+  "name": "Thrum",
+  "summary": "Adds haptic feedback to trackpad actions like scrolling, zooming, and switching desktops"
+ },
+ "seanay-sys/tidyleft": {
+  "name": "TidyLeft",
+  "summary": "Open-source Mac cleaner and app uninstaller for leftovers and developer caches"
+ },
+ "floorianmb/tidywise": {
+  "name": "Tidywise",
+  "summary": "Organizes files into topic folders using local AI"
+ },
+ "KLWSharpe/tietie": {
+  "name": "Tietie",
+  "summary": "Clipboard history that pastes items by number key and finds copied images by the text inside them, with an interface in Traditional Chinese"
+ },
+ "aonetimeusername/timbre": {
+  "name": "Timbre",
+  "summary": "Automatically optimizes Mac audio based on your device and what you're listening to"
+ },
+ "elijah7x/tivano": {
+  "name": "Tivano",
+  "summary": "Native macOS workspace for managing and coordinating AI coding agents"
+ },
+ "jlab13/tlumach": {
+  "name": "Tlumach",
+  "summary": "Menu bar translator that shows selected-text translations with a shortcut in any app"
+ },
+ "stanczykwyatt/tonecap": {
+  "name": "Tonecap",
+  "summary": "Plays mechanical keyboard sounds as you type, synthesized from switch, plate, case and keycap settings instead of recordings"
+ },
+ "Torravia/Torravia": {
+  "name": "Torravia",
+  "summary": "BitTorrent client for downloads and seeding, with extensible search providers"
+ },
+ "sveinbjornpalsson/torrentpreview": {
+  "name": "Torrent Preview",
+  "summary": "Quick Look extension for previewing .torrent contents"
+ },
+ "HolyMayhem/TorrServe-Silicon": {
+  "name": "TorrServe",
+  "summary": "SwiftUI controller for TorrServer that unifies server management, torrent search, media library, metadata, and playback in one app"
+ },
+ "sindresorhus/touch-bar-simulator": {
+  "name": "Touch Bar Simulator",
+  "summary": "Use the Touch Bar on any Mac"
+ },
+ "ilyalesik/touch-emoji": {
+  "name": "Touch Emoji",
+  "summary": "Emoji picker for MacBook Pro Touch Bar"
+ },
+ "Genesius001/touchbar-layers": {
+  "name": "TouchBar Layers",
+  "summary": "Touch Bar dashboard for AI usage limits, system status, and app shortcuts"
+ },
+ "csmunozgonzalez/touchbar-studio": {
+  "name": "TouchBar Studio",
+  "summary": "Customizes the Touch Bar with profiles, shortcuts, themes, and mini-apps"
+ },
+ "jisi71/TranslateHUD": {
+  "name": "TranslateHUD",
+  "summary": "Translate selected text or a screen area with a keyboard shortcut"
+ },
+ "iseebi/TransporterPad": {
+  "name": "TransporterPad",
+  "summary": "iOS/Android app deployment tool for macOS"
+ },
+ "jlong/TrelloApp": {
+  "name": "TrelloApp",
+  "summary": "Unofficial Trello desktop wrapper"
+ },
+ "wilu222/tripleclick": {
+  "name": "TripleClick",
+  "summary": "Maps a three-finger trackpad tap to a mouse middle-click"
+ },
+ "sinhong2011/triwarden": {
+  "name": "Triwarden",
+  "summary": "Native Mac password manager for Vaultwarden and Bitwarden (Swift/SwiftUI, Touch ID, AutoFill)"
+ },
+ "geragarazagh/tts": {
+  "name": "TTS",
+  "summary": "Text to speech app that reads text aloud with the voices of macOS, Siri’s included, and saves it as MP3"
+ },
+ "billthefarmer/ctuner": {
+  "name": "Tuner",
+  "summary": "Instrument tuner"
+ },
+ "vladsboev-web/TurboControl": {
+  "name": "TurboControl",
+  "summary": "Lightweight menu bar app for macOS to toggle Intel Turbo Boost, control fans, monitor thermals & power, and manage battery charge limits"
+ },
+ "deeflect/typeset": {
+  "name": "Typeset.md",
+  "summary": "Native Markdown reader optimized for AI coding assistant and GitHub docs"
+ },
+ "nickustinov/typester-macos": {
+  "name": "Typester",
+  "summary": "Enables speech-to-text dictation using Soniox or Deepgram"
+ },
+ "stanczykwyatt/unblock-eject": {
+  "name": "Unblock Eject",
+  "summary": "Shows which apps have files open on a disk that won't eject, quits them politely and ejects"
+ },
+ "geragarazagh/unwindow": {
+  "name": "Unwindow",
+  "summary": "Window hider: a shortcut, or a modifier-click on any window’s minimize button, hides every window on every Space, full screen included, and leaves the bare desktop"
+ },
+ "gee1k/uPic": {
+  "name": "uPic",
+  "summary": "Image and file uploader with multi-provider storage support and automatic shareable link copying"
+ },
+ "betoxf/Usagebar": {
+  "name": "Usagebar",
+  "summary": "Menu bar tracker for Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits and reset times"
+ },
+ "methol/usage-bar": {
+  "name": "UsageBar",
+  "summary": "Live bar that shows Claude usage and remaining quota at a glance"
+ },
+ "David-Cohen974/usage-beacon": {
+  "name": "UsageBeacon",
+  "summary": "Menu bar AI budget tracker with daily runway, spend, notifications, widgets, and a floating HUD"
+ },
+ "deximple/usageswitch": {
+  "name": "UsageSwitch",
+  "summary": "Menu bar app that shows which Claude or Codex account may run out before it resets, and suggests which one to use next"
+ },
+ "franklioxygen/v2s": {
+  "name": "v2s",
+  "summary": "Turns microphone or app audio into real-time bilingual subtitles for meetings, calls, live streams, and videos"
+ },
+ "vChewing/vChewing-macOS": {
+  "name": "vChewing 唯音",
+  "summary": "Open-source Chinese input method supporting Pinyin and Zhuyin"
+ },
+ "aonetimeusername/velvane": {
+  "name": "Velvane",
+  "summary": "Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop"
+ },
+ "notaaryansh/velvet": {
+  "name": "Velvet",
+  "summary": "Native YouTube Music desktop client for macOS"
+ },
+ "sarogreco/Verticar": {
+  "name": "Verticar",
+  "summary": "Turns an iPad into a portrait Mac display using Sidecar"
+ },
+ "relsett/voicefn": {
+  "name": "VoiceFn",
+  "summary": "Global voice dictation that types speech at the cursor using the Fn key"
+ },
+ "gug007/voice-to-text": {
+  "name": "VoiceToText",
+  "summary": "Offline speech-to-text dictation that types spoken words into the active app"
+ },
+ "jpdominguez/volumist": {
+  "name": "Volumist",
+  "summary": "Per-app volume, output, EQ, and loudness balancing, with automatic ducking during calls"
+ },
+ "OrtexIsArtem/vortex": {
+  "name": "Vortex",
+  "summary": "Notch app with a focus timer, clipboard history, a file shelf that catches new builds, screen-to-task capture with OCR, and keys Claude Code can use without seeing them"
+ },
+ "Lakr233/vphone-cli": {
+  "name": "vphone-cli",
+  "summary": "CLI to boot a virtual iPhone (iOS 26) with Apple Virtualization.framework and PCC research VM infrastructure"
+ },
+ "sapio-sat/vyshyvka-bar": {
+  "name": "VYSHYVKA BAR",
+  "summary": "Adds Ukrainian embroidered patterns and useful controls to the MacBook Pro Touch Bar"
+ },
+ "wlzh/watermark-flow-mac": {
+  "name": "WatermarkFlow",
+  "summary": "Menu bar tool that adds watermarks to clipboard images and copies the result back ready to paste"
+ },
+ "getoffmyhack/waveSDR": {
+  "name": "waveSDR",
+  "summary": "Software-defined radio app"
+ },
+ "blitzederich/waygate": {
+  "name": "Waygate",
+  "summary": "Shares your Mac's VPN or proxy connection with other devices on your local network"
+ },
+ "JaffarSk24/WE-KeySwitcher": {
+  "name": "WE KeySwitcher",
+  "summary": "Corrects wrong-layout text between Russian and English or Slovak on Apple Silicon Macs"
+ },
+ "JaffarSk24/WE-Screenshot": {
+  "name": "WE Screenshot",
+  "summary": "Menu bar screenshot tool with annotation and optional Google Drive upload"
+ },
+ "ivg-design/web-watcher": {
+  "name": "WebWatcher",
+  "summary": "Monitors website updates and sends notifications"
+ },
+ "onlyoneaman/wideawake": {
+  "name": "Wide Awake",
+  "summary": "Menu bar app that keeps your Mac awake and allows sleep when conditions are met"
+ },
+ "anoying-kid/Wifi-Qr-Connect": {
+  "name": "WiFi QR Connect",
+  "summary": "Scan and generate Wi-Fi QR codes to connect or share networks instantly"
+ },
+ "wlzh/window-layout-memory": {
+  "name": "Window Layout Memory",
+  "summary": "Remembers each app's window position and size per display setup, restoring layout after reconnects or re-login"
+ },
+ "roypadina/window-organizer": {
+  "name": "Window Organizer",
+  "summary": "Minimize, close, quit or force-quit every app and window, each on its own global shortcut, with per-app rules"
+ },
+ "martonpaulo/windowhop": {
+  "name": "WindowHop",
+  "summary": "Switch between windows, not just apps, with large icons or live previews"
+ },
+ "neural-beat/winkeys": {
+  "name": "WinKeys",
+  "summary": "Open-source keyboard shortcut remapping tool that brings Windows shortcut habits to Mac for users switching from Windows"
+ },
+ "sibawono/WiredDisplay": {
+  "name": "WiredDisplay",
+  "summary": "Turns an iPad into a Mac display over USB-C or Wi-Fi, including for headless Macs"
+ },
+ "s3onghyun/wound": {
+  "name": "Wound",
+  "summary": "Mechanical watch app that winds down in real time and can be rewound with your mouse"
+ },
+ "ssamadgh/WWDCsrt": {
+  "name": "WWDC.srt",
+  "summary": "Subtitle downloader for WWDC session videos"
+ },
+ "donbytyqi/xconvertx": {
+  "name": "XConvertX",
+  "summary": "Free image and video converter integrated into the Finder context menu"
+ },
+ "teddychan/yahoo-keykey-2": {
+  "name": "Yahoo! KeyKey 2",
+  "summary": "Traditional Chinese Cangjie and Simplex input method"
+ },
+ "veaceslavmafteiaevoluta/yana": {
+  "name": "YANA",
+  "summary": "Turns the MacBook notch into a hub for system HUDs, menu-bar tools, and quick controls"
+ },
+ "DenBeke/YouTube-Downloader-for-macOS": {
+  "name": "YouTube Downloader for macOS",
+  "summary": "YouTube video downloader from the menu bar"
+ },
+ "ProxedService/zapret2-mac": {
+  "name": "Zapret2Mac",
+  "summary": "macOS network tool that helps bypass DPI-based blocks on sites like YouTube and Discord"
+ },
+ "gostonx/Zonedial": {
+  "name": "Zonedial",
+  "summary": "Lightweight menu bar app for tracking time across multiple time zones at a glance"
+ },
+ "owenuone/Zyo": {
+  "name": "Zyo",
+  "summary": "Translate while typing with offline real-time translation in an open-source macOS input method"
+ },
+ "chenmozhe008/qingo": {
+  "name": "小清(Qingo)",
+  "summary": "Mac cleaner that safely clears caches from 60+ creative and developer apps, with undo"
+ },
+ "AAAAA-STUDIO/AAAAA-Usage-Plugin-app-macOS": {
+  "name": "用量监控",
+  "summary": "Menu bar and floating panel for checking Codex quotas, DeepSeek balances, and Kimi membership usage"
+ },
+ "amitskr/Swiftmoji": {
+  "name": "Swiftmoji",
+  "summary": "Type emoji anywhere with Slack-style shortcuts such as :thumbsup:"
+ },
+ "YunaBraska/issuelight": {
+  "name": "IssueLight",
+  "summary": "Menu bar monitor for servers and services that stays quiet until something needs attention"
+ },
+ "laszlo-farkas/soundpane": {
+  "name": "Soundpane",
+  "summary": "Set the volume and the output device of each app from the menu bar"
+ }
+}

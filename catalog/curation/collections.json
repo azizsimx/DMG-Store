@@ -1,0 +1,121 @@
+[
+  {
+    "id": "first-day",
+    "name": "First day with a new Mac",
+    "about": "Small tools that make macOS nicer straight away.",
+    "apps": [
+      "cask/rectangle",
+      "cask/maccy",
+      "cask/stats",
+      "cask/alt-tab",
+      "cask/iina",
+      "cask/keepassxc",
+      "cask/monitorcontrol",
+      "cask/localsend"
+    ]
+  },
+  {
+    "id": "md-workstation",
+    "name": "MD workstation",
+    "about": "Build a system, run it, bias it and get topologies for your ligands.",
+    "apps": [
+      "formula/gromacs",
+      "formula/packmol",
+      "conda/ambertools",
+      "conda/acpype",
+      "conda/plumed",
+      "conda/pdbfixer",
+      "conda/openmm",
+      "formula/micromamba"
+    ]
+  },
+  {
+    "id": "make-something",
+    "name": "Make something",
+    "about": "Draw, model, record and edit without a subscription.",
+    "apps": [
+      "cask/blender",
+      "cask/krita",
+      "cask/inkscape",
+      "cask/gimp",
+      "cask/obs",
+      "cask/audacity",
+      "cask/handbrake-app",
+      "cask/freecad"
+    ]
+  },
+  {
+    "id": "molecule-viewers",
+    "name": "Molecule viewers",
+    "about": "Look at structures and trajectories, then render the figure.",
+    "apps": [
+      "formula/pymol",
+      "link/chimerax",
+      "link/vmd",
+      "cask/avogadro",
+      "cask/ovito",
+      "conda/nglview",
+      "cask/paraview",
+      "cask/blender"
+    ]
+  },
+  {
+    "id": "papers-and-thesis",
+    "name": "Papers and thesis",
+    "about": "References, LaTeX, diagrams and reading.",
+    "apps": [
+      "cask/zotero",
+      "cask/texshop",
+      "cask/basictex",
+      "formula/typst",
+      "cask/jabref",
+      "cask/skim",
+      "cask/drawio",
+      "cask/libreoffice"
+    ]
+  },
+  {
+    "id": "trajectory-to-figure",
+    "name": "From trajectory to figure",
+    "about": "Contacts, clusters and free energies, ending in a clean plot.",
+    "apps": [
+      "conda/mdanalysis",
+      "conda/mdtraj",
+      "conda/prolif",
+      "conda/gmx_mmpbsa",
+      "conda/jupyterlab",
+      "formula/gnuplot",
+      "cask/inkscape"
+    ]
+  },
+  {
+    "id": "developer-desk",
+    "name": "Developer desk",
+    "about": "Editor, terminal, containers and the command line.",
+    "apps": [
+      "cask/ghostty",
+      "cask/vscodium",
+      "cask/zed",
+      "cask/podman-desktop",
+      "cask/utm",
+      "cask/bruno",
+      "formula/lazygit",
+      "formula/uv"
+    ]
+  },
+  {
+    "id": "ml-on-simulations",
+    "name": "Machine learning on simulations",
+    "about": "Features, state models and graph networks for molecular data.",
+    "apps": [
+      "conda/pytorch",
+      "conda/pytorch_geometric",
+      "conda/scikit-learn",
+      "conda/deeptime",
+      "conda/umap-learn",
+      "conda/hdbscan",
+      "conda/shap",
+      "conda/chemprop"
+    ]
+  }
+]

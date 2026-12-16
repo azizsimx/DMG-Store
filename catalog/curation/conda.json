@@ -1,0 +1,710 @@
+{
+  "openmm": {
+    "name": "OpenMM",
+    "category": "simulation",
+    "repo": "openmm/openmm",
+    "summary": "Molecular dynamics engine you drive from Python, with custom forces and Apple GPU support through OpenCL.",
+    "run": "python -m openmm.testInstallation"
+  },
+  "plumed": {
+    "name": "PLUMED",
+    "category": "simulation",
+    "repo": "plumed/plumed2",
+    "summary": "Collective variables, metadynamics and free-energy analysis for any major MD engine.",
+    "run": "plumed info --version"
+  },
+  "ambertools": {
+    "name": "AmberTools",
+    "category": "simulation",
+    "repo": "Amber-MD/AmberClassic",
+    "summary": "LEaP, Antechamber, cpptraj and sqm: force fields, ligand parameters and trajectory processing.",
+    "run": "tleap -h",
+    "note": "Includes GAFF parameter assignment for small-molecule ligands."
+  },
+  "acpype": {
+    "name": "ACPYPE",
+    "category": "simulation",
+    "repo": "alanwilter/acpype",
+    "summary": "Writes GROMACS, Amber and CHARMM topologies for small molecules using Antechamber.",
+    "run": "acpype -h"
+  },
+  "pdbfixer": {
+    "name": "PDBFixer",
+    "category": "simulation",
+    "repo": "openmm/pdbfixer",
+    "summary": "Repairs PDB files: missing residues, atoms, hydrogens and solvent.",
+    "run": "pdbfixer --help"
+  },
+  "parmed": {
+    "name": "ParmEd",
+    "category": "simulation",
+    "repo": "ParmEd/ParmEd",
+    "summary": "Converts topologies between Amber, GROMACS, CHARMM and OpenMM, and edits parameters.",
+    "run": "parmed --help"
+  },
+  "openff-toolkit": {
+    "name": "OpenFF Toolkit",
+    "category": "simulation",
+    "repo": "openforcefield/openff-toolkit",
+    "summary": "Open Force Field parameters for drug-like molecules, assigned from chemical structure."
+  },
+  "openmmforcefields": {
+    "name": "openmmforcefields",
+    "category": "simulation",
+    "repo": "openmm/openmmforcefields",
+    "summary": "Amber, CHARMM, GAFF and OpenFF force fields ready for OpenMM."
+  },
+  "openmmtools": {
+    "name": "OpenMMTools",
+    "category": "simulation",
+    "repo": "choderalab/openmmtools",
+    "summary": "Extra integrators, replica exchange and alchemical methods for OpenMM."
+  },
+  "openmm-plumed": {
+    "name": "OpenMM-PLUMED",
+    "category": "simulation",
+    "repo": "openmm/openmm-plumed",
+    "summary": "Runs PLUMED biases inside OpenMM simulations."
+  },
+  "openmm-torch": {
+    "name": "OpenMM-Torch",
+    "category": "simulation",
+    "repo": "openmm/openmm-torch",
+    "summary": "Uses a PyTorch model as a force in OpenMM."
+  },
+  "openmm-ml": {
+    "name": "OpenMM-ML",
+    "category": "simulation",
+    "repo": "openmm/openmm-ml",
+    "summary": "Simulates with machine-learned potentials such as ANI and MACE through OpenMM."
+  },
+  "hoomd": {
+    "name": "HOOMD-blue",
+    "category": "simulation",
+    "repo": "glotzerlab/hoomd-blue",
+    "summary": "Particle simulation toolkit for soft matter and self-assembly."
+  },
+  "openpathsampling": {
+    "name": "OpenPathSampling",
+    "category": "simulation",
+    "repo": "openpathsampling/openpathsampling",
+    "summary": "Transition path and interface sampling for rare events."
+  },
+  "westpa": {
+    "name": "WESTPA",
+    "category": "simulation",
+    "repo": "westpa/westpa",
+    "summary": "Weighted ensemble sampling for rare events, on top of your MD engine.",
+    "run": "w_init --help"
+  },
+  "vermouth": {
+    "name": "Martinize2",
+    "category": "simulation",
+    "repo": "marrink-lab/vermouth-martinize",
+    "summary": "Turns atomistic proteins into Martini coarse-grained models and topologies.",
+    "run": "martinize2 -h"
+  },
+  "deepmd-kit": {
+    "name": "DeePMD-kit",
+    "category": "simulation",
+    "repo": "deepmodeling/deepmd-kit",
+    "summary": "Trains and runs deep-learning interatomic potentials.",
+    "run": "dp --version"
+  },
+  "torchmd-net": {
+    "name": "TorchMD-Net",
+    "category": "simulation",
+    "repo": "torchmd/torchmd-net",
+    "summary": "Neural network potentials, with training tools and OpenMM support.",
+    "run": "torchmd-train --help"
+  },
+  "propka": {
+    "name": "PROPKA",
+    "category": "simulation",
+    "repo": "jensengroup/propka",
+    "summary": "Predicts pKa values of protein residues, to choose protonation states before a run.",
+    "run": "propka3 --help"
+  },
+  "pdb2pqr": {
+    "name": "PDB2PQR",
+    "category": "simulation",
+    "repo": "Electrostatics/pdb2pqr",
+    "summary": "Prepares structures for electrostatics: charges, radii and protonation.",
+    "run": "pdb2pqr --help"
+  },
+  "mbuild": {
+    "name": "mBuild",
+    "category": "simulation",
+    "repo": "mosdef-hub/mbuild",
+    "summary": "Builds complex molecular systems from reusable parts."
+  },
+  "foyer": {
+    "name": "Foyer",
+    "category": "simulation",
+    "repo": "mosdef-hub/foyer",
+    "summary": "Applies force fields to chemical topologies with readable rules.",
+    "run": "foyer --help"
+  },
+  "mdanalysis": {
+    "name": "MDAnalysis",
+    "category": "trajectory",
+    "repo": "MDAnalysis/mdanalysis",
+    "summary": "Python library to read and analyze trajectories from GROMACS, Amber, NAMD, LAMMPS and more."
+  },
+  "mdtraj": {
+    "name": "MDTraj",
+    "category": "trajectory",
+    "repo": "mdtraj/mdtraj",
+    "summary": "Fast trajectory analysis: RMSD, secondary structure, hydrogen bonds and distances.",
+    "run": "mdconvert --help"
+  },
+  "gmx_mmpbsa": {
+    "name": "gmx_MMPBSA",
+    "category": "trajectory",
+    "repo": "Valdes-Tresanco-MS/gmx_MMPBSA",
+    "summary": "End-state binding free energies, MM/PBSA and MM/GBSA, straight from GROMACS files.",
+    "run": "gmx_MMPBSA -h",
+    "separate": true,
+    "note": "Needs an older NumPy than the other tools, so DMG Store gives it an environment of its own."
+  },
+  "prolif": {
+    "name": "ProLIF",
+    "category": "trajectory",
+    "repo": "chemosim-lab/ProLIF",
+    "summary": "Interaction fingerprints between ligands, peptides and proteins over a trajectory."
+  },
+  "deeptime": {
+    "name": "deeptime",
+    "category": "trajectory",
+    "repo": "deeptime-ml/deeptime",
+    "summary": "Markov state models, TICA and deep dimension reduction for time series."
+  },
+  "freud": {
+    "name": "freud",
+    "category": "trajectory",
+    "repo": "glotzerlab/freud",
+    "summary": "Order parameters, clusters and radial distribution functions for particle systems."
+  },
+  "alchemlyb": {
+    "name": "alchemlyb",
+    "category": "trajectory",
+    "repo": "alchemistry/alchemlyb",
+    "summary": "Free energies from alchemical simulations of GROMACS, Amber and others."
+  },
+  "pymbar": {
+    "name": "pymbar",
+    "category": "trajectory",
+    "repo": "choderalab/pymbar",
+    "summary": "MBAR and BAR estimators for free energies and reweighting."
+  },
+  "openfe": {
+    "name": "OpenFE",
+    "category": "trajectory",
+    "repo": "OpenFreeEnergy/openfe",
+    "summary": "Plans, runs and analyzes relative binding free energy calculations.",
+    "run": "openfe --version"
+  },
+  "mdahole2": {
+    "name": "MDAHole2",
+    "category": "trajectory",
+    "repo": "MDAnalysis/mdahole2",
+    "summary": "Measures pore radii along channels, from structures or trajectories."
+  },
+  "waterdynamics": {
+    "name": "waterdynamics",
+    "category": "trajectory",
+    "repo": "MDAnalysis/waterdynamics",
+    "summary": "Water orientation, survival probability and diffusion near surfaces."
+  },
+  "lipyphilic": {
+    "name": "LiPyphilic",
+    "category": "trajectory",
+    "repo": "p-j-smith/lipyphilic",
+    "summary": "Lipid membrane analysis: area per lipid, flip-flop, thickness and order."
+  },
+  "membrane-curvature": {
+    "name": "MembraneCurvature",
+    "category": "trajectory",
+    "repo": "MDAnalysis/membrane-curvature",
+    "summary": "Mean and Gaussian curvature of membranes from trajectories."
+  },
+  "gromacswrapper": {
+    "name": "GromacsWrapper",
+    "category": "trajectory",
+    "repo": "Becksteinlab/GromacsWrapper",
+    "summary": "Calls GROMACS tools from Python and reads .mdp, .ndx and .xvg files."
+  },
+  "panedr": {
+    "name": "panedr",
+    "category": "trajectory",
+    "repo": "MDAnalysis/panedr",
+    "summary": "Loads GROMACS .edr energy files into pandas tables."
+  },
+  "freesasa": {
+    "name": "FreeSASA",
+    "category": "trajectory",
+    "repo": "mittinatten/freesasa",
+    "summary": "Solvent-accessible surface area, from a structure or per residue."
+  },
+  "dssp": {
+    "name": "DSSP",
+    "category": "trajectory",
+    "repo": "PDB-REDO/dssp",
+    "summary": "Assigns protein secondary structure from coordinates.",
+    "run": "mkdssp --version"
+  },
+  "nglview": {
+    "name": "NGLView",
+    "category": "molviz",
+    "repo": "nglviewer/nglview",
+    "summary": "Interactive structures and trajectories inside Jupyter notebooks."
+  },
+  "py3dmol": {
+    "name": "py3Dmol",
+    "category": "molviz",
+    "repo": "3dmol/3Dmol.js",
+    "summary": "Light 3D molecular viewer for notebooks and web pages."
+  },
+  "molviewspec": {
+    "name": "MolViewSpec",
+    "category": "molviz",
+    "repo": "molstar/mol-view-spec",
+    "summary": "Describes molecular scenes in Python and shows them in Mol*."
+  },
+  "apbs": {
+    "name": "APBS",
+    "category": "molviz",
+    "repo": "Electrostatics/apbs",
+    "summary": "Solves the Poisson–Boltzmann equation for electrostatic surface maps.",
+    "run": "apbs --version"
+  },
+  "vina": {
+    "name": "AutoDock Vina",
+    "category": "chemistry",
+    "repo": "ccsb-scripps/AutoDock-Vina",
+    "summary": "Docks small molecules into protein binding sites.",
+    "run": "vina --version"
+  },
+  "smina": {
+    "name": "smina",
+    "category": "chemistry",
+    "repo": "mwojcikowski/smina",
+    "summary": "Vina fork with custom scoring and easier minimization.",
+    "run": "smina --version"
+  },
+  "meeko": {
+    "name": "Meeko",
+    "category": "chemistry",
+    "repo": "forlilab/Meeko",
+    "summary": "Prepares ligands and receptors for AutoDock and Vina.",
+    "run": "mk_prepare_ligand.py --help"
+  },
+  "plip": {
+    "name": "PLIP",
+    "category": "chemistry",
+    "repo": "pharmai/plip",
+    "summary": "Detects hydrogen bonds, stacking, hydrophobic and salt-bridge contacts in complexes.",
+    "run": "plip -h"
+  },
+  "fpocket": {
+    "name": "fpocket",
+    "category": "chemistry",
+    "repo": "Discngine/fpocket",
+    "summary": "Finds binding pockets, in single structures or along a trajectory.",
+    "run": "fpocket"
+  },
+  "datamol": {
+    "name": "datamol",
+    "category": "chemistry",
+    "repo": "datamol-io/datamol",
+    "summary": "Friendly layer over RDKit for preparing compound sets."
+  },
+  "chemprop": {
+    "name": "Chemprop",
+    "category": "chemistry",
+    "repo": "chemprop/chemprop",
+    "summary": "Message-passing neural networks for predicting molecular properties.",
+    "run": "chemprop --help"
+  },
+  "deepchem": {
+    "name": "DeepChem",
+    "category": "chemistry",
+    "repo": "deepchem/deepchem",
+    "summary": "Deep learning for drug discovery, materials and quantum chemistry."
+  },
+  "xtb": {
+    "name": "xTB",
+    "category": "chemistry",
+    "repo": "grimme-lab/xtb",
+    "summary": "Semi-empirical quantum chemistry that handles hundreds of atoms on a laptop.",
+    "run": "xtb --version"
+  },
+  "crest": {
+    "name": "CREST",
+    "category": "chemistry",
+    "repo": "crest-lab/crest",
+    "summary": "Finds conformers and non-covalent complexes with xTB metadynamics.",
+    "run": "crest --version"
+  },
+  "psi4": {
+    "name": "Psi4",
+    "category": "chemistry",
+    "repo": "psi4/psi4",
+    "summary": "Ab initio quantum chemistry with a Python interface, including SAPT interaction energies.",
+    "run": "psi4 --version"
+  },
+  "pyscf": {
+    "name": "PySCF",
+    "category": "chemistry",
+    "repo": "pyscf/pyscf",
+    "summary": "Quantum chemistry as a Python library."
+  },
+  "qe": {
+    "name": "Quantum ESPRESSO",
+    "category": "chemistry",
+    "repo": "QEF/q-e",
+    "summary": "Plane-wave density functional theory for materials.",
+    "run": "pw.x --version"
+  },
+  "mopac": {
+    "name": "MOPAC",
+    "category": "chemistry",
+    "repo": "openmopac/mopac",
+    "summary": "Semi-empirical quantum chemistry, including PM6 and PM7.",
+    "run": "mopac"
+  },
+  "gpaw": {
+    "name": "GPAW",
+    "category": "chemistry",
+    "summary": "Density functional theory in Python, built on ASE.",
+    "run": "gpaw --version",
+    "license": "GPL-3.0",
+    "source": "https://gitlab.com/gpaw/gpaw"
+  },
+  "ase": {
+    "name": "ASE",
+    "category": "chemistry",
+    "summary": "Atomic Simulation Environment: build, run and view atomistic calculations.",
+    "run": "ase --version",
+    "license": "LGPL-2.1",
+    "source": "https://gitlab.com/ase/ase"
+  },
+  "cclib": {
+    "name": "cclib",
+    "category": "chemistry",
+    "repo": "cclib/cclib",
+    "summary": "Parses output files from quantum chemistry programs.",
+    "run": "ccget --help"
+  },
+  "dftd4": {
+    "name": "DFT-D4",
+    "category": "chemistry",
+    "repo": "dftd4/dftd4",
+    "summary": "Dispersion corrections for density functional theory.",
+    "run": "dftd4 --version"
+  },
+  "biopython": {
+    "name": "Biopython",
+    "category": "research",
+    "repo": "biopython/biopython",
+    "summary": "Sequences, structures and databases in Python.",
+    "license": "LicenseRef-Biopython"
+  },
+  "biotite": {
+    "name": "Biotite",
+    "category": "research",
+    "repo": "biotite-dev/biotite",
+    "summary": "Sequence and structure analysis on NumPy arrays."
+  },
+  "prody": {
+    "name": "ProDy",
+    "category": "trajectory",
+    "repo": "prody/ProDy",
+    "summary": "Normal modes, elastic networks and protein dynamics.",
+    "run": "prody --help"
+  },
+  "jupyterlab": {
+    "name": "JupyterLab",
+    "category": "research",
+    "repo": "jupyterlab/jupyterlab",
+    "summary": "Notebook workspace for analysis, in the same environment as your MD tools.",
+    "run": "jupyter lab"
+  },
+  "scikit-learn": {
+    "name": "scikit-learn",
+    "category": "research",
+    "repo": "scikit-learn/scikit-learn",
+    "summary": "Clustering, classification, regression and dimension reduction."
+  },
+  "pytorch": {
+    "name": "PyTorch",
+    "category": "research",
+    "repo": "pytorch/pytorch",
+    "summary": "Deep learning with Apple GPU support."
+  },
+  "pytorch_geometric": {
+    "name": "PyTorch Geometric",
+    "category": "research",
+    "repo": "pyg-team/pytorch_geometric",
+    "summary": "Graph neural networks, for molecules, contacts and interaction networks."
+  },
+  "umap-learn": {
+    "name": "UMAP",
+    "category": "research",
+    "repo": "lmcinnes/umap",
+    "summary": "Projects high-dimensional data, such as conformations, into two dimensions."
+  },
+  "hdbscan": {
+    "name": "HDBSCAN",
+    "category": "research",
+    "repo": "scikit-learn-contrib/hdbscan",
+    "summary": "Density-based clustering that picks the number of clusters itself."
+  },
+  "xgboost": {
+    "name": "XGBoost",
+    "category": "research",
+    "repo": "dmlc/xgboost",
+    "summary": "Gradient-boosted trees for tabular features."
+  },
+  "shap": {
+    "name": "SHAP",
+    "category": "research",
+    "repo": "shap/shap",
+    "summary": "Explains which features drive a model’s predictions."
+  },
+  "optuna": {
+    "name": "Optuna",
+    "category": "research",
+    "repo": "optuna/optuna",
+    "summary": "Tunes model settings automatically."
+  },
+  "seaborn": {
+    "name": "seaborn",
+    "category": "research",
+    "repo": "mwaskom/seaborn",
+    "summary": "Statistical plots on top of Matplotlib."
+  },
+  "spyder": {
+    "name": "Spyder",
+    "category": "research",
+    "repo": "spyder-ide/spyder",
+    "summary": "Scientific Python editor with a variable explorer and plots pane.",
+    "run": "spyder"
+  },
+  "openmm-setup": {
+    "name": "OpenMM Setup",
+    "category": "simulation",
+    "repo": "openmm/openmm-setup",
+    "summary": "Prepares a protein for OpenMM in your browser, then writes or runs the simulation script.",
+    "run": "openmm-setup"
+  },
+  "openff-interchange": {
+    "name": "OpenFF Interchange",
+    "category": "simulation",
+    "repo": "openforcefield/openff-interchange",
+    "summary": "Moves a prepared system between OpenMM, GROMACS, Amber and LAMMPS."
+  },
+  "espaloma": {
+    "name": "espaloma",
+    "category": "simulation",
+    "repo": "choderalab/espaloma",
+    "summary": "Assigns force-field parameters to small molecules with graph neural networks.",
+    "separate": true
+  },
+  "torchani": {
+    "name": "TorchANI",
+    "category": "simulation",
+    "repo": "aiqm/torchani",
+    "summary": "ANI neural network potentials in PyTorch, for energies and forces near quantum accuracy."
+  },
+  "nequip": {
+    "name": "NequIP",
+    "category": "simulation",
+    "repo": "mir-group/nequip",
+    "summary": "Trains equivariant neural network potentials for molecular dynamics.",
+    "separate": true
+  },
+  "openmmdl": {
+    "name": "OpenMMDL",
+    "category": "simulation",
+    "repo": "wolberlab/OpenMMDL",
+    "summary": "Sets up, runs and analyzes protein–ligand simulations in OpenMM.",
+    "separate": true
+  },
+  "ovito": {
+    "name": "OVITO for Python",
+    "category": "molviz",
+    "summary": "Analyzes and renders particle trajectories from Python scripts and notebooks.",
+    "source": "https://gitlab.com/stuko/ovito",
+    "homepage": "https://www.ovito.org/"
+  },
+  "pyvista": {
+    "name": "PyVista",
+    "category": "molviz",
+    "repo": "pyvista/pyvista",
+    "summary": "Plots surfaces, volumes and density maps in 3D from Python."
+  },
+  "tidynamics": {
+    "name": "tidynamics",
+    "category": "trajectory",
+    "repo": "pdebuyl-lab/tidynamics",
+    "summary": "Computes mean-squared displacements and correlation functions quickly."
+  },
+  "signac": {
+    "name": "signac",
+    "category": "trajectory",
+    "repo": "glotzerlab/signac",
+    "summary": "Keeps the data of many simulation runs searchable and in order.",
+    "run": "signac --version"
+  },
+  "pdb-tools": {
+    "name": "pdb-tools",
+    "category": "simulation",
+    "repo": "haddocking/pdb-tools",
+    "summary": "Small commands that clean, split, merge and renumber PDB files."
+  },
+  "spyrmsd": {
+    "name": "spyrmsd",
+    "category": "chemistry",
+    "repo": "RMeli/spyrmsd",
+    "summary": "RMSD between docked poses that takes molecular symmetry into account."
+  },
+  "posebusters": {
+    "name": "PoseBusters",
+    "category": "chemistry",
+    "repo": "maabuu/posebusters",
+    "summary": "Checks whether docked or generated ligand poses are physically plausible.",
+    "run": "bust --help"
+  },
+  "mordredcommunity": {
+    "name": "mordred",
+    "category": "chemistry",
+    "repo": "JacksonBurns/mordred-community",
+    "summary": "Calculates more than 1,800 molecular descriptors for machine learning."
+  },
+  "molfeat": {
+    "name": "molfeat",
+    "category": "chemistry",
+    "repo": "datamol-io/molfeat",
+    "summary": "Turns molecules into features, from fingerprints to pretrained models."
+  },
+  "selfies": {
+    "name": "SELFIES",
+    "category": "chemistry",
+    "repo": "aspuru-guzik-group/selfies",
+    "summary": "A text form of molecules in which every string is a valid molecule, for generative models."
+  },
+  "chembl_webresource_client": {
+    "name": "ChEMBL client",
+    "category": "chemistry",
+    "repo": "chembl/chembl_webresource_client",
+    "summary": "Searches ChEMBL for compounds, targets and measured activities from Python."
+  },
+  "pubchempy": {
+    "name": "PubChemPy",
+    "category": "chemistry",
+    "repo": "mcs07/PubChemPy",
+    "summary": "Looks up structures, names and properties in PubChem from Python."
+  },
+  "geometric": {
+    "name": "geomeTRIC",
+    "category": "chemistry",
+    "repo": "leeping/geomeTRIC",
+    "summary": "Optimizes molecular geometries and transition states with many quantum chemistry programs.",
+    "run": "geometric-optimize --help"
+  },
+  "phonopy": {
+    "name": "phonopy",
+    "category": "chemistry",
+    "repo": "phonopy/phonopy",
+    "summary": "Phonon bands, density of states and thermal properties of crystals."
+  },
+  "pymatgen": {
+    "name": "pymatgen",
+    "category": "chemistry",
+    "repo": "materialsproject/pymatgen",
+    "summary": "Analyzes crystal structures, phase diagrams and calculation output."
+  },
+  "pandas": {
+    "name": "pandas",
+    "category": "research",
+    "repo": "pandas-dev/pandas",
+    "summary": "Tables in Python: load, clean, group and summarize data."
+  },
+  "matplotlib": {
+    "name": "Matplotlib",
+    "category": "research",
+    "repo": "matplotlib/matplotlib",
+    "summary": "The standard library for figures in Python, from quick plots to journal pages."
+  },
+  "plotly": {
+    "name": "Plotly",
+    "category": "research",
+    "repo": "plotly/plotly.py",
+    "summary": "Interactive charts for notebooks and web pages."
+  },
+  "lmfit": {
+    "name": "lmfit",
+    "category": "research",
+    "repo": "lmfit/lmfit-py",
+    "summary": "Fits curves with named parameters, bounds and error estimates."
+  },
+  "statsmodels": {
+    "name": "statsmodels",
+    "category": "research",
+    "repo": "statsmodels/statsmodels",
+    "summary": "Regression, hypothesis tests and time series in Python."
+  },
+  "uncertainties": {
+    "name": "uncertainties",
+    "category": "research",
+    "repo": "lmfit/uncertainties",
+    "summary": "Carries error bars through every calculation by itself."
+  },
+  "networkx": {
+    "name": "NetworkX",
+    "category": "research",
+    "repo": "networkx/networkx",
+    "summary": "Builds and analyzes networks, such as contact or hydrogen-bond graphs."
+  },
+  "lightgbm": {
+    "name": "LightGBM",
+    "category": "research",
+    "repo": "lightgbm-org/LightGBM",
+    "summary": "Fast gradient boosting for tables, often the best first model for descriptors."
+  },
+  "lightning": {
+    "name": "PyTorch Lightning",
+    "category": "research",
+    "repo": "Lightning-AI/pytorch-lightning",
+    "summary": "Takes the repetitive parts out of training PyTorch models."
+  },
+  "transformers": {
+    "name": "Transformers",
+    "category": "research",
+    "repo": "huggingface/transformers",
+    "summary": "Runs and trains pretrained models for text, proteins and images."
+  },
+  "tensorboard": {
+    "name": "TensorBoard",
+    "category": "research",
+    "repo": "tensorflow/tensorboard",
+    "summary": "Shows how a model learns, live in your browser.",
+    "run": "tensorboard --version"
+  },
+  "mlflow": {
+    "name": "MLflow",
+    "category": "research",
+    "repo": "mlflow/mlflow",
+    "summary": "Records every experiment with its settings, results and models.",
+    "run": "mlflow --version",
+    "separate": true
+  },
+  "streamlit": {
+    "name": "Streamlit",
+    "category": "research",
+    "repo": "streamlit/streamlit",
+    "summary": "Turns a Python script into an interactive web page for your data.",
+    "run": "streamlit --version"
+  }
+}

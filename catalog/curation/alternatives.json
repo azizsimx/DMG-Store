@@ -1,0 +1,275 @@
+[
+  {
+    "name": "Adobe Photoshop",
+    "apps": [
+      "cask/gimp",
+      "cask/krita",
+      "cask/pinta"
+    ]
+  },
+  {
+    "name": "Adobe Illustrator",
+    "apps": [
+      "cask/inkscape"
+    ]
+  },
+  {
+    "name": "Adobe Lightroom",
+    "apps": [
+      "cask/rawtherapee",
+      "github/darktable-org__darktable"
+    ]
+  },
+  {
+    "name": "Adobe Premiere Pro",
+    "apps": [
+      "cask/kdenlive",
+      "cask/shotcut"
+    ]
+  },
+  {
+    "name": "Adobe Audition",
+    "apps": [
+      "cask/audacity"
+    ]
+  },
+  {
+    "name": "Adobe Acrobat",
+    "apps": [
+      "cask/stirling-pdf",
+      "cask/pdfsam-basic",
+      "cask/skim"
+    ]
+  },
+  {
+    "name": "Microsoft Office",
+    "apps": [
+      "cask/libreoffice",
+      "cask/onlyoffice"
+    ]
+  },
+  {
+    "name": "Microsoft Outlook",
+    "apps": [
+      "cask/thunderbird",
+      "cask/mailspring"
+    ]
+  },
+  {
+    "name": "Microsoft Visio",
+    "apps": [
+      "cask/drawio"
+    ]
+  },
+  {
+    "name": "Notion",
+    "apps": [
+      "cask/appflowy",
+      "cask/affine"
+    ]
+  },
+  {
+    "name": "Evernote",
+    "apps": [
+      "cask/joplin",
+      "cask/standard-notes"
+    ]
+  },
+  {
+    "name": "EndNote",
+    "apps": [
+      "cask/zotero",
+      "cask/jabref"
+    ]
+  },
+  {
+    "name": "SPSS",
+    "apps": [
+      "cask/jamovi",
+      "cask/jasp"
+    ]
+  },
+  {
+    "name": "GraphPad Prism",
+    "apps": [
+      "cask/labplot",
+      "cask/jamovi",
+      "github/veusz__veusz"
+    ]
+  },
+  {
+    "name": "MATLAB",
+    "apps": [
+      "formula/octave",
+      "cask/julia-app"
+    ]
+  },
+  {
+    "name": "1Password",
+    "apps": [
+      "cask/keepassxc",
+      "cask/bitwarden"
+    ]
+  },
+  {
+    "name": "Magnet",
+    "apps": [
+      "cask/rectangle",
+      "cask/loop"
+    ]
+  },
+  {
+    "name": "Paste",
+    "apps": [
+      "cask/maccy",
+      "cask/clipy",
+      "github/hluk__copyq"
+    ]
+  },
+  {
+    "name": "Bartender",
+    "apps": [
+      "cask/thaw",
+      "cask/hiddenbar"
+    ]
+  },
+  {
+    "name": "iStat Menus",
+    "apps": [
+      "cask/stats"
+    ]
+  },
+  {
+    "name": "CleanMyMac",
+    "apps": [
+      "cask/puremac"
+    ]
+  },
+  {
+    "name": "CleanShot",
+    "apps": [
+      "cask/capso",
+      "cask/kap"
+    ]
+  },
+  {
+    "name": "Little Snitch",
+    "apps": [
+      "cask/lulu"
+    ]
+  },
+  {
+    "name": "TextExpander",
+    "apps": [
+      "cask/espanso"
+    ]
+  },
+  {
+    "name": "Slack",
+    "apps": [
+      "cask/mattermost",
+      "cask/zulip"
+    ]
+  },
+  {
+    "name": "Zoom",
+    "apps": [
+      "cask/jitsi-meet",
+      "cask/jami"
+    ]
+  },
+  {
+    "name": "TeamViewer",
+    "apps": [
+      "cask/rustdesk"
+    ]
+  },
+  {
+    "name": "Google Photos",
+    "apps": [
+      "cask/ente"
+    ]
+  },
+  {
+    "name": "Dropbox",
+    "apps": [
+      "cask/nextcloud",
+      "cask/syncthing-app"
+    ]
+  },
+  {
+    "name": "Parallels Desktop",
+    "apps": [
+      "cask/utm"
+    ]
+  },
+  {
+    "name": "Docker Desktop",
+    "apps": [
+      "cask/podman-desktop"
+    ]
+  },
+  {
+    "name": "Postman",
+    "apps": [
+      "cask/bruno",
+      "cask/insomnia"
+    ]
+  },
+  {
+    "name": "Sibelius",
+    "apps": [
+      "cask/musescore"
+    ]
+  },
+  {
+    "name": "SolidWorks",
+    "apps": [
+      "cask/freecad"
+    ]
+  },
+  {
+    "name": "Cinema 4D",
+    "apps": [
+      "cask/blender"
+    ]
+  },
+  {
+    "name": "ChatGPT",
+    "apps": [
+      "cask/jan",
+      "cask/ollama-app"
+    ]
+  },
+  {
+    "name": "Grammarly",
+    "apps": [
+      "cask/harper-desktop"
+    ]
+  },
+  {
+    "name": "YNAB",
+    "apps": [
+      "cask/actual"
+    ]
+  },
+  {
+    "name": "AutoCAD",
+    "apps": [
+      "github/librecad__librecad",
+      "cask/freecad"
+    ]
+  },
+  {
+    "name": "GoodNotes",
+    "apps": [
+      "github/xournalpp__xournalpp"
+    ]
+  },
+  {
+    "name": "Alfred",
+    "apps": [
+      "github/oliverschwendener__ueli"
+    ]
+  }
+]
