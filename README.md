@@ -227,8 +227,6 @@ If DMG Store saved you some time, a star helps others find it.
 
 ## Thanks
 
-To everyone who writes the apps listed here. To [OpenMacApps](https://openmacapps.com), whose directory gave this list most of its apps. And to [Homebrew](https://brew.sh), [conda-forge](https://conda-forge.org), [Electron](https://www.electronjs.org), [Simple Icons](https://simpleicons.org), [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) and the [Gabarito](https://github.com/naipefoundry/gabarito) typeface. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) says where descriptions and logos come from, and under which licence.
-
 App names and logos belong to their owners and are shown only to identify each app. DMG Store is not affiliated with them or with Apple. Mac and App Store are trademarks of Apple Inc.
 
 Made by [Abdul Aziz Mandal](https://azizsimx.github.io). Free software under the [MIT licence](LICENSE).
