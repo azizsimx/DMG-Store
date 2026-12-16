@@ -166,9 +166,7 @@ GitHub answers sixty questions an hour from one internet connection. DMG Store a
 
 A job on GitHub rebuilds the list every day from three sources:
 
-1. **[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years.
-2. **[OpenMacApps](https://openmacapps.com).** Its editors read the licence of every app. New ones arrive here with the daily job.
-3. **[`catalog/github.txt`](catalog/github.txt).** One link per line, chosen by hand. It includes the apps that only [opendmg.app](https://opendmg.app) had.
+**[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years.
 
 Science and command-line tools are picked by hand and come from Homebrew and conda-forge.
 
