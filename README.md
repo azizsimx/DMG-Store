@@ -30,11 +30,14 @@ Good free Mac apps are scattered over thousands of GitHub pages. You have to fin
 - **One button.** Press **Get**. The app comes straight from its developer, is checked, and lands in Applications. Nearly all Mac apps need no setup and no Terminal.
 - **Easy to find.** 16 categories with shelves such as "Edit video" or "Passwords and two-factor codes", and a search that understands what an app is for.
 - **Clear app pages.** See what an app does, its licence, where it comes from and what is checked. Many pages have screenshots too.
+- **Charts.** See which open-source apps people install, star, fork and watch most, for all apps or for one section, such as molecular dynamics.
 - **Always current.** See every update on one page and install them all with one click. The list itself refreshes every day.
 - **Add anything from GitHub.** Paste a project's link. DMG Store finds the newest version for your Mac, gives the app its own logo, puts it in the section that fits its description, and tells you about updates.
 - **Every app on one page.** **All apps** shows how many there are, of which kind, and which ones are new.
 - **Honest labels.** An app that isn't fully open source, is no longer developed or hasn't been checked by Apple says so on its page.
 - **Private.** No account, no ads, no tracking.
+
+![The Charts page: the three most installed apps on blocks in their own colours, the others ranked below](docs/charts.png)
 
 | Every app in its own colours | Popular apps for daily life |
 | :---: | :---: |
@@ -70,8 +73,8 @@ To check yours, open the Apple menu and choose **About This Mac**.
 
 | For | For example |
 | --- | --- |
-| Writing and notes | LibreOffice, Joplin, TeXstudio, Stirling PDF |
-| Mac utilities | Stats, MonitorControl, Hidden Bar, Pearcleaner, Boring Notch |
+| Writing and notes | LibreOffice, Joplin, TeXstudio, LyX, Stirling PDF |
+| Mac utilities | Stats, MonitorControl, Hidden Bar, GrandPerspective, KDE Connect |
 | Productivity | Rectangle, Maccy, AltTab, Espanso |
 | Audio and video | VLC, IINA, OBS, HandBrake, Kdenlive, Audacity |
 | Design and 3D | GIMP, Krita, Inkscape, Blender, darktable |
@@ -79,7 +82,7 @@ To check yours, open the Apple menu and choose **About This Mac**.
 | Privacy and security | KeePassXC, Bitwarden, LuLu, Mullvad VPN |
 | AI | Ollama, Jan, Cherry Studio, and dictation, usage meters and coding agents |
 | Developer tools | Ghostty, Zed, VSCodium, UTM, Podman Desktop, DBeaver |
-| Games | Luanti, SuperTuxKart, OpenEmu, RetroArch |
+| Games | Luanti, SuperTuxKart, FlightGear, OpenEmu, RetroArch |
 
 ### Free instead of paid
 
@@ -109,7 +112,7 @@ DMG Store is made by a computational chemist, so it also carries what you need t
 | Molecular visualization | PyMOL, Avogadro, OVITO, NGLView, ParaView, Molecular Nodes |
 | Chemistry and docking | RDKit, Open Babel, AutoDock Vina, PoseBusters, PLIP, xTB, Psi4, CP2K |
 | Machine learning | PyTorch, PyTorch Geometric, Chemprop, TorchANI, NequIP |
-| Research and data | JupyterLab, pandas, Matplotlib, Veusz, Zotero, Fiji, RStudio |
+| Research and data | JupyterLab, pandas, Matplotlib, Veusz, Zotero, Fiji, QuPath, Cytoscape, RStudio |
 
 - Python tools share one environment in `~/.dmgstore`, apart from any other Python on your Mac. A tool that clashes with the others gets an environment of its own.
 - The GROMACS build runs on the CPU. That suits system setup, short tests and analysis.
@@ -123,7 +126,7 @@ DMG Store is made by a computational chemist, so it also carries what you need t
 - **No surprises.** The app can't use your camera, microphone or Bluetooth, and it updates itself only with files signed by this project's own key.
 - **Open from end to end.** A release that GitHub builds from this code lists `SHA256SUMS.txt` among its files and carries proof of where it was made. [How to check](docs/INSTALL.md#check-your-download).
 
-It connects only to GitHub (the list, logos, new versions, and the screenshots on an app's page), to Homebrew and conda-forge (command-line and science tools), and to an app's developer when you press Get. Homebrew's usage statistics are switched off.
+It connects only to GitHub (the list, logos, new versions, the numbers in the charts, and the screenshots on an app's page), to Homebrew and conda-forge (command-line and science tools, and Homebrew's public install counts), and to an app's developer when you press Get. Homebrew's usage statistics are switched off.
 
 Being on the list is not a security review. DMG Store installs what each project publishes, so choose apps you trust.
 
@@ -162,12 +165,24 @@ GitHub answers sixty questions an hour from one internet connection. DMG Store a
 </details>
 
 <details>
+<summary><b>Where do the numbers in the charts come from?</b></summary>
+<br>
+
+- **Most installed:** [Homebrew's public counts](https://formulae.brew.sh/analytics/) for the past year. Apps that come only from GitHub have no such count.
+- **Most starred and most forked:** GitHub. Some star counts are rounded.
+- **Most watched:** GitHub gives this number for one project at a time. When you open the charts, DMG Store asks about the best-known projects, and about a few more at each visit. It keeps the answers for a week.
+
+DMG Store sends nothing about you to anyone to get them.
+
+</details>
+
+<details>
 <summary><b>Where do the apps come from?</b></summary>
 <br>
 
 A job on GitHub rebuilds the list every day:
 
-- **[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years.
+- **[Homebrew](https://brew.sh).** Apps found there must run natively on Apple silicon, have their real source code on GitHub under an open-source licence, and have changed in the last three years. Well-known apps whose code lives elsewhere, such as GitLab, SourceForge, Codeberg or KDE, are added by hand.
 - **Open directories of Mac apps**, and **[`catalog/github.txt`](catalog/github.txt)**, a list with one link per line.
 
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) names every source and its licence.
